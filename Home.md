@@ -1,4 +1,4 @@
-# 🏠 Välkommen till Tidsregistrering och Löne-Kalkylator Wiki
+# 🏠 Välkommen till Arbetstidskalkylator Wiki
 
 > **Din kompletta guide till att använda och utveckla appen för svenska detaljhandelsanställda**
 
@@ -6,7 +6,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.22-blue.svg)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2024.02.00-brightgreen.svg)](https://developer.android.com/jetpack/compose)
 
-## 📖 Vad är Tidsregistrering och Löne-Kalkylator?
+## 📖 Vad är Arbetstidskalkylator?
 
 En modern Android-app byggd med **Kotlin** och **Jetpack Compose** för att hjälpa detaljhandelsanställda att:
 
@@ -85,9 +85,9 @@ Appen följer officiella riktlinjer från:
 
 ## 🆘 Behöver du hjälp?
 
-- **🐛 Buggrapporter**: [Skapa Bug Report](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=bug_report.yml)
-- **💡 Funktionsförslag**: [Skapa Feature Request](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=feature_request.yml)  
-- **❓ Allmänna frågor**: [GitHub Discussions](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions)
+- **🐛 Buggrapporter**: [Skapa Bug Report](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
+- **💡 Funktionsförslag**: [Skapa Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)  
+- **❓ Allmänna frågor**: [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
 
 ## 📚 Wiki-innehåll
 
@@ -108,6 +108,6 @@ Appen följer officiella riktlinjer från:
 
 *Hjälper dig att få rätt betalt för ditt arbete enligt Detaljhandelsavtalet*
 
-[![Download](https://img.shields.io/badge/📱%20Ladda%20ner-APK-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/latest)
+[![Download](https://img.shields.io/badge/📱%20Ladda%20ner-APK-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
 
 </div>

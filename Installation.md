@@ -1,6 +1,6 @@
 # 📱 Installation
 
-> **Komplett guide för att ladda ner och installera Tidsregistrering och Löne-Kalkylator**
+> **Komplett guide för att ladda ner och installera Arbetstidskalkylator**
 
 ## 🔧 Systemkrav
 
@@ -19,7 +19,7 @@
 ### Metod 1: GitHub Releases (Rekommenderad)
 
 1. **Besök release-sidan**:
-   - Gå till [🚀 Releases](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/latest)
+   - Gå till [🚀 Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
    - Du ser den senaste versionen längst upp
 
 2. **Ladda ner APK**:
@@ -28,7 +28,7 @@
 
 ### Metod 2: Direkt länk
 ```
-https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/latest/download/Tidsregistrerings-Kalkylator-v1.1.62-beta.apk
+https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest/download/Tidsregistrerings-Kalkylator-v1.1.62-beta.apk
 ```
 
 ## 🔧 Installation på Android
@@ -87,7 +87,7 @@ https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/lat
 
 ### Manuell uppdatering
 1. **Kontrollera ny version**:
-   - Besök [Releases](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases)
+   - Besök [Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases)
    - Jämför versionsnummer med din nuvarande
 
 2. **Ladda ner och installera**:
@@ -167,7 +167,7 @@ adb install Tidsregistrerings-Kalkylator-v1.1.62-beta.apk
 
 Om du fortfarande har problem:
 
-1. **Skapa Bug Report**: [🐛 Rapportera problem](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=bug_report.yml)
+1. **Skapa Bug Report**: [🐛 Rapportera problem](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
 
 2. **Inkludera följande information**:
    - Android-version
@@ -194,6 +194,6 @@ Efter lyckad installation:
 
 *Få rätt betalt för ditt arbete enligt Detaljhandelsavtalet*
 
-[![Download](https://img.shields.io/badge/📱%20Ladda%20ner-APK-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/latest)
+[![Download](https://img.shields.io/badge/📱%20Ladda%20ner-APK-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
 
 </div>

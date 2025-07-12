@@ -1,6 +1,6 @@
 # 📖 Användarguide
 
-> **Komplett guide för att använda alla funktioner i Tidsregistrering och Löne-Kalkylator**
+> **Komplett guide för att använda alla funktioner i Arbetstidskalkylator**
 
 ## 🚀 Första gången du öppnar appen
 
@@ -251,7 +251,7 @@ När du känner dig bekväm med grundfunktionerna:
 
 1. 🔧 **[Utforska utvecklarguiden →](Utvecklarguide)** om du vill bidra till projektet
 2. ❓ **[Läs FAQ →](FAQ)** för lösningar på vanliga problem
-3. 💬 **[Delta i diskussioner →](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions)** med andra användare
+3. 💬 **[Delta i diskussioner →](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)** med andra användare
 
 ---
 

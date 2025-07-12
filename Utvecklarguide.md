@@ -23,14 +23,14 @@
 ### 1. Klona repository
 
 ```bash
-git clone https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-.git
-cd Tidsregistrering-och-Lon-Kalkylator-
+git clone https://github.com/tjelite1986/Arbetstidskalkylator.git
+cd Arbetstidskalkylator
 ```
 
 ### 2. Projektstruktur
 
 ```
-📂 Tidsregistrering-och-Lon-Kalkylator-/
+📂 Arbetstidskalkylator/
 ├── 📁 TimeReportCalculator/     # Huvudapp (Kotlin + Compose)
 │   ├── 📁 app/src/main/java/com/example/timereportcalculator/
 │   │   ├── 📁 data/            # Datamodeller
@@ -417,16 +417,16 @@ Innan PR godkänns:
 
 ### Projekt-specifika
 - [Detaljhandelsavtalet](https://www.handels.se/)
-- [GitHub Issues](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues)
-- [Discussions](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions)
+- [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues)
+- [Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
 
 ---
 
 ## 🎯 Nästa steg
 
 1. 📚 **[Läs API-dokumentationen →](API-Dokumentation)** för djupare teknisk förståelse
-2. 🐛 **[Rapportera buggar →](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues)** du hittar under utveckling
-3. 💬 **[Diskutera idéer →](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions)** med andra utvecklare
+2. 🐛 **[Rapportera buggar →](https://github.com/tjelite1986/Arbetstidskalkylator/issues)** du hittar under utveckling
+3. 💬 **[Diskutera idéer →](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)** med andra utvecklare
 
 ---
 
@@ -436,6 +436,6 @@ Innan PR godkänns:
 
 *Hjälp till att förbättra appen som hjälper arbetare få rätt betalt*
 
-[![Contribute](https://img.shields.io/badge/🤝%20Bidra-GitHub-blue?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-)
+[![Contribute](https://img.shields.io/badge/🤝%20Bidra-GitHub-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator)
 
 </div>

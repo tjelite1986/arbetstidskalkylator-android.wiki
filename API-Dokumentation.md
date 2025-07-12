@@ -1,6 +1,6 @@
 # 📚 API-Dokumentation
 
-> **Teknisk dokumentation för Tidsregistrering och Löne-Kalkylator**
+> **Teknisk dokumentation för Arbetstidskalkylator**
 
 ## 🏛️ Arkitektur
 
@@ -570,6 +570,6 @@ androidTestImplementation("androidx.compose.ui:ui-test-junit4")
 
 *Komplett API-referens för utvecklare och bidragsgivare*
 
-[![GitHub](https://img.shields.io/badge/📂%20Källkod-GitHub-blue?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-)
+[![GitHub](https://img.shields.io/badge/📂%20Källkod-GitHub-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator)
 
 </div>

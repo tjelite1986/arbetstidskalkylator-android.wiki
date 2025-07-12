@@ -1,6 +1,6 @@
 # 📋 Changelog - Versionshistorik
 
-> **Komplett versionshistorik för Tidsregistrering och Löne-Kalkylator**
+> **Komplett versionshistorik för Arbetstidskalkylator**
 
 ---
 
@@ -247,11 +247,11 @@
 
 Har du idéer för framtida versioner? 
 
-**💡 Föreslå funktioner**: [Feature Request](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=feature_request.yml)
+**💡 Föreslå funktioner**: [Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)
 
-**🐛 Rapportera buggar**: [Bug Report](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=bug_report.yml)
+**🐛 Rapportera buggar**: [Bug Report](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
 
-**💬 Diskutera**: [GitHub Discussions](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions)
+**💬 Diskutera**: [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
 
 ---
 
@@ -285,8 +285,8 @@ Format: `v[MAJOR].[MINOR].[PATCH]-[STAGE]`
 
 *Varje version gör det enklare att få rätt betalt för ditt arbete*
 
-[![Latest Release](https://img.shields.io/badge/📥%20Senaste-Version-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/latest)
-[![All Releases](https://img.shields.io/badge/📋%20Alla-Versioner-blue?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases)
+[![Latest Release](https://img.shields.io/badge/📥%20Senaste-Version-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
+[![All Releases](https://img.shields.io/badge/📋%20Alla-Versioner-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases)
 
 [⬆️ Tillbaka till toppen](#-changelog---versionshistorik)
 

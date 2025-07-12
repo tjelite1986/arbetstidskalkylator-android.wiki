@@ -1,12 +1,12 @@
 # ❓ FAQ - Vanliga frågor
 
-> **Svar på de mest förekommande frågorna om Tidsregistrering och Löne-Kalkylator**
+> **Svar på de mest förekommande frågorna om Arbetstidskalkylator**
 
 ## 🚀 Installation och komma igång
 
 ### Hur installerar jag appen?
 
-**Svar**: Ladda ner senaste APK-fil från [GitHub Releases](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases/latest) och följ [installationsguiden](Installation).
+**Svar**: Ladda ner senaste APK-fil från [GitHub Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest) och följ [installationsguiden](Installation).
 
 **Systemkrav**: Android 5.0+ och 15 MB lagringsutrymme.
 
@@ -153,7 +153,7 @@ Den kommer dock inte ha branschspecifika regler för andra områden.
 
 **Framtida planer**:
 - Automatisk synkronisering mellan enheter planeras
-- Se [GitHub Issues](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues) för progress
+- Se [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues) för progress
 
 ---
 
@@ -201,7 +201,7 @@ Den kommer dock inte ha branschspecifika regler för andra områden.
 3. **Avinstallera och installera om** appen
 4. **Frigör lagringsutrymme** (minst 50 MB ledigt)
 
-Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=bug_report.yml)
+Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
 
 ### Appen känns långsam
 
@@ -250,7 +250,7 @@ Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsreg
 **Kommande funktioner**:
 - Grafer och trendanalys
 - Jämförelser mellan perioder
-- Se [Feature Requests](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+- Se [Feature Requests](https://github.com/tjelite1986/Arbetstidskalkylator/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
 ### Stöder appen mörkt tema?
 
@@ -270,7 +270,7 @@ Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsreg
 ### Var rapporterar jag buggar?
 
 **GitHub Issues** (rekommenderat):
-1. Gå till [Bug Reports](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=bug_report.yml)
+1. Gå till [Bug Reports](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
 2. Fyll i mall med:
    - Android-version
    - Appversion  
@@ -280,8 +280,8 @@ Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsreg
 ### Hur föreslår jag nya funktioner?
 
 **Feature Requests**:
-1. Kontrollera [befintliga förslag](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
-2. Skapa [ny Feature Request](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=feature_request.yml)
+1. Kontrollera [befintliga förslag](https://github.com/tjelite1986/Arbetstidskalkylator/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+2. Skapa [ny Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)
 3. Beskriv tydligt vad funktionen ska göra och varför
 
 ### Kan jag bidra till utvecklingen?
@@ -295,8 +295,8 @@ Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsreg
 ### Var kan jag diskutera med andra användare?
 
 **Community**:
-- [GitHub Discussions](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions) - Allmänna frågor och diskussioner
-- [Issues](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues) - Buggar och funktionsförslag
+- [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions) - Allmänna frågor och diskussioner
+- [Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues) - Buggar och funktionsförslag
 
 ---
 
@@ -305,7 +305,7 @@ Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsreg
 ### Hur vet jag när det finns uppdateringar?
 
 **Metoder**:
-1. **Manuell kontroll**: Besök [Releases](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/releases) regelbundet
+1. **Manuell kontroll**: Besök [Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases) regelbundet
 2. **Watch repository**: Klicka "Watch" på GitHub för notifikationer
 3. **Follow utvecklare**: [@tjelite1986](https://github.com/tjelite1986)
 
@@ -362,8 +362,8 @@ Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Tidsreg
 
 *Kontakta oss via GitHub för snabbt svar*
 
-[![Questions](https://img.shields.io/badge/❓%20Fler%20frågor-Discussions-blue?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/discussions)
-[![Bug Report](https://img.shields.io/badge/🐛%20Rapportera-Problem-red?style=for-the-badge)](https://github.com/tjelite1986/Tidsregistrering-och-Lon-Kalkylator-/issues/new?template=bug_report.yml)
+[![Questions](https://img.shields.io/badge/❓%20Fler%20frågor-Discussions-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
+[![Bug Report](https://img.shields.io/badge/🐛%20Rapportera-Problem-red?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
 
 [⬆️ Tillbaka till toppen](#-faq---vanliga-frågor)
 
