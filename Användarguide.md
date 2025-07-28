@@ -1,266 +1,246 @@
-# 📖 Användarguide
+# 📚 Användarguide
 
-> **Komplett guide för att använda alla funktioner i Arbetstidskalkylator**
+Komplett guide för att använda Arbetstidskalkylator effektivt.
 
-## 🚀 Första gången du öppnar appen
+## 🏠 Huvudskärm (Hem)
 
-### Initial konfiguration
+### 📊 Översiktskort
+- **Aktuell Period**: Visar vald tidsperiod (vecka/månad)
+- **Totala Timmar**: Summa arbetstimmar för perioden
+- **Beräknad Lön**: Total lön inklusive OB-tillägg
+- **Genomsnittslön**: Lön per timme inklusive tillägg
 
-1. **Välkommen till appen!**
-   - Vid första öppningen ser du huvudskärmen
-   - Appen är förkonfigurerad med standardinställningar för Detaljhandelsavtalet
+### 📅 Kalendervy
+- **Klicka på datum** för att se dagsinformation
+- **Gröna dagar** = Registrerade arbetsdagar
+- **Röd cirkel** = Dagens datum
+- **Pilar** = Navigera mellan månader
 
-2. **Grundinställningar** (rekommenderat att konfigurera först):
-   - Tryck på **⚙️ Inställningar** 
-   - Ställ in din **avtalsnivå** (ålder/erfarenhet)
-   - Välj **arbetsplatstyp** (Butik eller Lager)
-   - Konfigurera **standardarbetstider**
+## ➕ Lägga till Arbetsdag
 
-## 📅 Registrera arbetstid
+### Grundläggande Registrering
 
-### Lägg till en arbetsdag (AddDayDialog)
+1. **Välj Datum**
+   - Klicka på önskat datum i kalendern
+   - Eller tryck kalenderikonen för datumväljare
+
+2. **Ange Arbetstider**
+   - **Starttid**: När du började arbeta
+   - **Sluttid**: När du slutade arbeta
+   - Använd klickbara tidsknappar eller skriv direkt
 
-1. **Öppna dialog**:
-   - Tryck på **➕-knappen** på huvudskärmen
-   - En fullskärms-dialog öppnas
+3. **Konfigurera Raster**
+   - **Automatisk**: Systemet beräknar lagstadgade raster
+   - **Manuell**: Ange exakt rastlängd i minuter
+   - **Inga raster**: För korta arbetspass
 
-2. **Välj datum**:
-   - Använd **←/→ knappar** för att navigera mellan datum
-   - Eller tryck på datumet för att öppna datumväljaren
+4. **Välj Arbetsplatstyp**
+   - **Butik**: Använder butiks-OB-satser
+   - **Lager**: Använder lager-OB-satser
 
-3. **Ange arbetstider**:
-   - **Starttid**: När du började arbeta (t.ex. 09:00)
-   - **Sluttid**: När du slutade arbeta (t.ex. 17:30)
-   - Tiderna förfylls med dina standardvärden
+5. **Beskrivning** (Valfritt)
+   - Ex: "Lagerarbete", "Kundtjänst", "Inventering"
 
-4. **Konfigurera raster**:
+### 🚀 Använd Arbetsmallar
 
-   **Automatisk rast** (rekommenderad):
-   - Systemet beräknar raster enligt lag:
-     - Arbete 6+ timmar: 30 min rast
-     - Arbete 8+ timmar: 45 min rast
+**Skapa Mall:**
+1. Fyll i en komplett arbetsdag
+2. Tryck **"Spara som mall"**
+3. Ge mallen ett namn (ex: "Helgdag Butik")
 
-   **Manuell rast**:
-   - Aktivera "Manuell rast"
-   - Ange antingen:
-     - **Rast-start och slut** (t.ex. 12:00-12:30)
-     - **Antal rastminuter** (t.ex. 30 min)
+**Använda Mall:**
+1. Tryck **"Använd mall"** (högst upp i dialogen)
+2. Välj önskad mall från listan
+3. Justera vid behov och spara
 
-5. **Lägg till beskrivning** (valfritt):
-   - Exempel: "Lagerarbete", "Kundtjänst", "Inventering"
-   - Hjälper dig komma ihåg vad du arbetade med
+## 📊 Statistik & Rapporter
 
-6. **Spara**:
-   - Tryck **"Lägg till"**
-   - Dagen visas nu i din lista
+### 📈 Statistikskärm
 
-### Redigera befintlig dag
+**Periodsammanfattning:**
+- **Totala arbetstimmar** för vald period
+- **Grundlön** (exklusive tillägg)
+- **OB-tillägg** uppdelat per typ
+- **Bruttolön** (före skatt)
+- **Nettolön** (efter preliminärskatt)
+- **Semesterersättning** (12% av bruttolön)
 
-1. **Tryck på dagen** i listan
-2. **Uppdatera information** i samma dialog
-3. **Spara ändringar**
+**Detaljerad Uppdelning:**
+- **Per dag**: Daglig lön och timmar
+- **Per vecka**: Veckosammanfattningar
+- **Per månad**: Månadsrapporter
 
-### Ta bort dag
+### 📊 Grafer och Visualiseringar
+- **Timmar per dag**: Stapeldiagram
+- **Löneutveckling**: Linjediagram
+- **OB-fördelning**: Cirkeldiagram
 
-1. **Håll intryckt** på dagen i listan
-2. **Bekräfta borttagning**
+## ⚙️ Inställningar
 
-## 💰 Beräkna lön och OB
+### 👤 Personliga Inställningar
 
-### Automatisk beräkning
+**Avtalsnivå:**
+- Välj baserat på ålder och erfarenhet
+- Påverkar din grundlön per timme
 
-1. **Registrera alla arbetsdagar** för perioden
-2. **Tryck "Beräkna totalt"**
-3. **Granska resultatet** i sammanfattningskortet:
-   - **Totala arbetstimmar**
-   - **Grundlön** (ordinarie arbetstimmar × timlön)
-   - **OB-tillägg** (uppdelat per typ)
-   - **Bruttolön** (grundlön + OB)
-   - **Skatt** (beräknad med din skattesats)
-   - **Nettolön** (efter skatt)
-   - **Semesterersättning** (12% av bruttolön)
+**Skattesats:**
+- Ange din preliminärskatt (vanligt 25-35%)
+- Används för nettoberäkningar
 
-### OB-beräkning förklaring
+### 🏢 Arbetsplatsinställningar
 
-#### Butik OB-satser:
-- **Mån-fre 18:15-20:00**: +50% av grundlön
-- **Mån-fre efter 20:00**: +70% av grundlön  
-- **Lördag efter 12:00**: +100% av grundlön
-- **Söndag**: +100% av grundlön
-- **Helgdagar**: +100% av grundlön
+**Standard Arbetsplatstyp:**
+- Välj "Butik" eller "Lager" som standard
+- Kan ändras per arbetsdag
 
-#### Lager OB-satser:
-- **Mån-fre 06:00-07:00**: +40% av grundlön
-- **Mån-fre 18:00-23:00**: +40% av grundlön
-- **Mån-fre 23:00-06:00**: +70% av grundlön
-- **Lördag 06:00-23:00**: +40% av grundlön
-- **Lördag nätter**: +70% av grundlön
-- **Söndag**: +100% av grundlön
-- **Helgdagar**: +100% av grundlön
+**Automatiska Raster:**
+- Aktivera för automatisk rastberäkning
+- Följer Arbetsmiljöverkets regler
 
-## 📊 Filtrera och visa data
+### 💰 OB-Satser (Avancerat)
 
-### Periodfiltrering
+**Butik OB-Satser:**
+- Måndag-Fredag 18:15-20:00: +50%
+- Måndag-Fredag efter 20:00: +70%
+- Lördag efter 12:00: +100%
+- Söndag hela dagen: +100%
+- Helgdagar: +100%
 
-1. **Tryck på filterikonen** (📅)
-2. **Välj period**:
-   - **Denna vecka**
-   - **Denna månad**  
-   - **Anpassad period** (välj start- och slutdatum)
+**Lager OB-Satser:**
+- Måndag-Fredag 06:00-07:00: +40%
+- Måndag-Fredag 18:00-23:00: +40%
+- Måndag-Fredag 23:00-06:00: +70%
+- Lördag 06:00-23:00: +40%
+- Lördag nätter: +70%
+- Söndag: +100%
+- Helgdagar: +100%
 
-3. **Tillämpa filter**:
-   - Endast dagar inom vald period visas
-   - Beräkningar uppdateras automatiskt
+### 📅 Helgdagar
 
-### Visa detaljer
+**Automatiska Svenska Helgdagar:**
+- Nyårsdagen, Trettondedag jul
+- Långfredag, Annandag påsk
+- Första maj, Kristi himmelsfärd
+- Nationaldagen, Midsommarafton
+- Alla helgons dag, Julafton, Juldagen, Nyårsafton
 
-- **Tryck på en dag** för att se fullständig information
-- **Tryck på "Visa detaljer"** i sammanfattningen för OB-uppdelning
+**Företagsspecifika Helgdagar:**
+- Lägg till extra helgdagar för ditt företag
+- Ex: Extra ledig dag, företagsspecifika dagar
 
-## 💾 Exportera och säkerhetskopiera data
+## 💾 Data & Backup
 
-### JSON-export (rekommenderad)
+### 📤 Export Funktioner
 
-1. **Öppna menyn** (☰)
-2. **Välj "Exportera data"**
-3. **Välj "JSON-format"**
-4. **Välj sparplats**:
-   - **Lokalt**: Spara på enheten
-   - **Google Drive**: Automatisk molnlagring
+**JSON Export:**
+- Fullständig backup av all data
+- Kan importeras till ny installation
+- Bevarar alla inställningar och historik
 
-### Excel-kompatibel export
+**Excel-kompatibel CSV:**
+- Importera till Excel/Google Sheets
+- Färdiga kolumner för analys
+- Månadsrapporter och sammanfattningar
 
-1. **Välj "Excel-format"** istället för JSON
-2. **Filen sparas** som .csv som kan öppnas i Excel
-3. **Innehåller**:
-   - Alla arbetsdagar med tider
-   - Beräknad lön och OB per dag
-   - Totalsummor
+### ☁️ Google Drive Backup
 
-### Import av data
+**Konfigurera Backup:**
+1. Gå till **Export** > **Backup Inställningar**
+2. Tryck **"Anslut Google Drive"**
+3. Logga in med ditt Google-konto
+4. Välj **backup-frekvens** (dagligen/veckovis)
 
-1. **Välj "Importera data"**
-2. **Välj JSON-fil** från tidigare export
-3. **Bekräfta import** - befintlig data ersätts
+**Återställa från Backup:**
+1. Installera appen på ny enhet
+2. Gå till **Import** funktionen
+3. Välj **"Återställ från Google Drive"**
+4. Välj önskad backup-fil
 
-## ⚙️ Avancerade inställningar
+### 📱 Lokal Datahantering
 
-### Avtalsnivåer
+**Importera Data:**
+- Välj JSON-fil från enhetens lagring
+- Bekräfta import (befintlig data ersätts)
+- Kontrollera att data importerats korrekt
 
-1. **Gå till Inställningar**
-2. **Välj din kategori**:
-   - **16-19 år**: Specifik minimilön per ålder
-   - **1-3+ års erfarenhet**: Högre löner med erfarenhet
-3. **Grundlönen uppdateras** automatiskt
+**Rensa Data:**
+- **Rensa period**: Ta bort data för viss tidsperiod
+- **Rensa allt**: Återställ appen till grundinställningar
+- **Varning**: Denna åtgärd kan inte ångras
 
-### Anpassa OB-satser
+## 🔧 Tips & Tricks
 
-1. **Avancerade inställningar** > **OB-satser**
-2. **Välj arbetsplatstyp** (Butik/Lager)
-3. **Anpassa procentuella tillägg** för olika tidsperioder
-4. **Återställ till standard** om du vill ångra ändringar
+### ⚡ Effektiv Tidsregistrering
 
-### Helgdagar
+1. **Använd mallar** för återkommande arbetspass
+2. **Registrera samma dag** du arbetar
+3. **Aktivera påminnelser** för att inte glömma
+4. **Dubbelkolla OB-tider** för maximala tillägg
 
-1. **Inställningar** > **Helgdagar**
-2. **Svenska helgdagar** aktiveras automatiskt
-3. **Lägg till företagshelgdagar**:
-   - Tryck "Lägg till anpassad helgdag"
-   - Ange datum och namn
-   - Exempel: "Företagsfest", "Stängningsdag"
+### 📊 Optimera Löneberäkningar
 
-### Arbetstidsinställningar
+1. **Kontrollera avtalsnivå** regelbundet
+2. **Använd rätt arbetsplatstyp** för korrekta OB-satser
+3. **Inkludera alla arbetstimmar** även korta pass
+4. **Uppdatera skattesats** vid förändring
 
-1. **Standardarbetstider**:
-   - Ställ in dina vanliga start-/sluttider
-   - Förfyller automatiskt i AddDayDialog
+### 🔄 Rutiner för Backup
 
-2. **Rastinställningar**:
-   - Aktivera/inaktivera automatiska raster
-   - Anpassa rastlängd per arbetstimmar
+1. **Exportera månadsvis** som säkerhet
+2. **Testa återställning** någon gång per år
+3. **Spara flera kopior** på olika platser
+4. **Dokumentera lösenord** för Google Drive
 
-### Tema och utseende
+## ❓ Vanliga Frågor (FAQ)
 
-1. **Välj tema**:
-   - **Ljust tema** (standard)
-   - **Mörkt tema** för arbete på kvällar
+### 🕐 Tidsregistrering
 
-2. **Språk**: Svenska (fast inställning)
+**F: Kan jag ändra en redan registrerad dag?**
+S: Ja, klicka på dagen i kalendern och välj "Redigera".
 
-## 📱 Tips och tricks
+**F: Vad händer om jag glömmer registrera en dag?**
+S: Du kan lägga till dagar retroaktivt. Välj datum och fyll i informationen.
 
-### Snabba genvägar
+**F: Hur hanteras arbetstider över midnatt?**
+S: Ange sluttid nästa dag (ex: start 22:00, slut 06:00 +1 dag).
 
-- **Dubbeltryck på datum** för att snabbt lägga till samma arbetstider som föregående dag
-- **Svep åt höger** på dag för snabbredigering
-- **Svep åt vänster** för snabbbortagning
+### 💰 Löneberäkningar
 
-### Effektiv dataregistrering
+**F: Varför stämmer inte min lön med beräkningen?**  
+S: Kontrollera avtalsnivå, arbetsplatstyp och OB-satser. Olika företag kan ha lokala avtal.
 
-1. **Registrera dagligen** för bästa noggrannhet
-2. **Använd beskrivningsfält** för att komma ihåg arbetsuppgifter
-3. **Exportera veckovis** för säkerhetskopiering
+**F: Inkluderas semesterersättning i månadsberäkningen?**
+S: Ja, 12% semesterersättning läggs till bruttolönen enligt kollektivavtal.
 
-### Felhantering
+**F: Hur beräknas skatt?**
+S: Preliminärskatt dras från bruttolön baserat på din inställda skattesats.
 
-- **Röda felmeddelanden**: Kontrollera att tider är logiska (start före slut)
-- **Varningar**: Kontrollera ovanligt långa/korta arbetsdagar
-- **Rastvalidering**: Systemet påminner om obligatoriska raster
+### 📱 Tekniskt
 
-## 🔔 Notifikationer och påminnelser
+**F: Kan jag använda appen offline?**
+S: Ja, all grundfunktionalitet fungerar utan internetanslutning.
 
-### Aktivera påminnelser
+**F: Synkroniseras data mellan enheter?**
+S: Endast via manuell backup/restore till Google Drive.
 
-1. **Inställningar** > **Notifikationer**
-2. **Dagliga påminnelser**:
-   - Påminnelse att registrera arbetstid
-   - Anpassningsbar tid (t.ex. 20:00)
+**F: Är mina data säkra?**
+S: Ja, all data lagras lokalt på din enhet. Ingen data skickas utan din tillåtelse.
 
-3. **Veckopåminnelser**:
-   - Påminnelse att beräkna och exportera veckolön
-   - Skickas på söndagar
+## 📞 Support & Hjälp
 
-## ❓ Vanliga frågor under användning
+**Behöver du hjälp?**
 
-### "Varför stämmer inte min OB?"
+- **🐛 [Rapportera Problem](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)**
+- **💡 [Föreslå Förbättringar](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)**
+- **💬 [Diskussioner & Frågor](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)**
 
-**Kontrollera**:
-1. Att du valt rätt arbetsplatstyp (Butik/Lager)
-2. Att datum och tider är korrekta
-3. Att helgdagar är korrekt konfigurerade
-
-### "Kan jag ändra gamla registreringar?"
-
-**Ja**:
-1. Tryck på dagen i listan
-2. Uppdatera information
-3. Spara - alla beräkningar uppdateras automatiskt
-
-### "Vad händer med min data om jag uppdaterar appen?"
-
-**Data bevaras**:
-- All data lagras lokalt på enheten
-- Uppdateringar påverkar inte befintliga registreringar
-- Exportera som säkerhet innan stora uppdateringar
+**Relaterade Guider:**
+- **🏠 [Hem](Home)** - Projektöversikt
+- **📱 [Installation](Installation)** - Installationsguide
+- **💻 [Developer Setup](Developer-Setup)** - För utvecklare
 
 ---
 
-## 🎯 Nästa steg
+**🎯 Du är nu expert på Arbetstidskalkylator!**
 
-När du känner dig bekväm med grundfunktionerna:
-
-1. 🔧 **[Utforska utvecklarguiden →](Utvecklarguide)** om du vill bidra till projektet
-2. ❓ **[Läs FAQ →](FAQ)** för lösningar på vanliga problem
-3. 💬 **[Delta i diskussioner →](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)** med andra användare
-
----
-
-<div align="center">
-
-**🇸🇪 Framgångsrik tidsregistrering!**
-
-*Nu kan du enkelt hålla koll på din arbetstid och få rätt betalt*
-
-[![Support](https://img.shields.io/badge/🆘%20Support-FAQ-blue?style=for-the-badge)](FAQ)
-
-</div>
+*För teknisk dokumentation, se [API Documentation](API-Documentation)*
