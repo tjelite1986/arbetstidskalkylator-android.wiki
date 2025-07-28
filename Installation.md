@@ -1,199 +1,140 @@
-# 📱 Installation
+# 📱 Installation Guide
 
-> **Komplett guide för att ladda ner och installera Arbetstidskalkylator**
+Denna guide hjälper dig att installera Arbetstidskalkylator på din Android-enhet.
 
-## 🔧 Systemkrav
+## 📋 Systemkrav
 
-### Minimikrav
 - **📱 Android 5.0 (API 21)** eller senare
 - **💾 15 MB** lagringsutrymme
-- **🔒 Tillstånd** för installation från okända källor
+- **🔒 Tillåt installation från okända källor** (för APK-installation)
 
-### Rekommenderat
-- **📱 Android 8.0 (API 26)** eller senare för optimal prestanda
-- **💾 50 MB** ledigt utrymme för framtida uppdateringar
-- **🌐 Internetanslutning** för Google Drive-synkronisering (valfritt)
+## 📦 Installation via GitHub Releases (Rekommenderat)
 
-## 📥 Ladda ner appen
+### Steg 1: Ladda ner APK
 
-### Metod 1: GitHub Releases (Rekommenderad)
+1. Gå till **[GitHub Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)**
+2. Ladda ner senaste **APK-fil** (ex. `Tidsregistrerings-Kalkylator-v1.1.127.apk`)
+3. Spara filen på din Android-enhet
 
-1. **Besök release-sidan**:
-   - Gå till [🚀 Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
-   - Du ser den senaste versionen längst upp
+### Steg 2: Aktivera Installation från Okända Källor
 
-2. **Ladda ner APK**:
-   - Klicka på **APK-filen** (t.ex. `Tidsregistrerings-Kalkylator-v1.1.62-beta.apk`)
-   - Filen börjar laddas ner till din enhet
+**Android 8.0+ (Oreo och senare):**
+1. Öppna **Inställningar** > **Säkerhet & integritet** > **Installera okända appar**
+2. Välj **webbläsaren** eller **filhanteraren** du använder
+3. Aktivera **"Tillåt från denna källa"**
 
-### Metod 2: Direkt länk
-```
-https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest/download/Tidsregistrerings-Kalkylator-v1.1.62-beta.apk
-```
-
-## 🔧 Installation på Android
-
-### Steg 1: Aktivera installation från okända källor
-
-#### Android 8.0+ (Rekommenderad metod)
-1. **Öppna APK-filen** du laddade ner
-2. Om det är första gången får du en varning
-3. Tryck på **"Inställningar"**
-4. Aktivera **"Tillåt från denna källa"**
-5. Gå tillbaka och tryck **"Installera"**
-
-#### Android 7.1 och äldre (Global inställning)
-1. Gå till **Inställningar** > **Säkerhet**
+**Android 7.1 och tidigare:**
+1. Öppna **Inställningar** > **Säkerhet** 
 2. Aktivera **"Okända källor"**
-3. Bekräfta med **"OK"**
+3. Bekräfta genom att trycka **"OK"**
 
-### Steg 2: Installera appen
+### Steg 3: Installera Appen
 
-1. **Hitta APK-filen**:
-   - Öppna **Filhanteraren** eller **Nedladdningar**
-   - Leta efter `Tidsregistrerings-Kalkylator-v1.1.62-beta.apk`
+1. Öppna **APK-filen** med filhanteraren
+2. Tryck **"Installera"**
+3. Vänta tills installationen är klar
+4. Tryck **"Öppna"** för att starta appen
 
-2. **Starta installationen**:
-   - Tryck på APK-filen
-   - Tryck **"Installera"**
-   - Vänta tills installationen är klar
+## 🔧 Installation för Utvecklare
 
-3. **Öppna appen**:
-   - Tryck **"Öppna"** direkt efter installation
-   - Eller hitta app-ikonen på hemskärmen/app-lådan
+### Förutsättningar
+- **Android Studio** (senaste versionen)
+- **JDK 11** eller högre
+- **Android SDK** med API 21+
 
-## 🛡️ Säkerhetsverifiering
-
-### Verifiera att appen är äkta
-
-1. **Kontrollera nedladdningskälla**:
-   - Ladda endast ner från officiella GitHub releases
-   - URL ska börja med `https://github.com/tjelite1986/`
-
-2. **Kontrollera filnamn**:
-   - Ska innehålla `Tidsregistrerings-Kalkylator`
-   - Versionsnummer (t.ex. `v1.1.62-beta`)
-   - Filändelse `.apk`
-
-3. **Kontrollera filstorlek**:
-   - APK-filen ska vara cirka 10-15 MB
-   - Mycket mindre eller större filer kan vara felaktiga
-
-## 🔄 Uppdatering
-
-### Automatisk notifiering
-- Appen kan inte uppdateras automatiskt via Play Store
-- Du måste manuellt ladda ner nya versioner från GitHub
-
-### Manuell uppdatering
-1. **Kontrollera ny version**:
-   - Besök [Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases)
-   - Jämför versionsnummer med din nuvarande
-
-2. **Ladda ner och installera**:
-   - Ladda ner senaste APK
-   - Installera över befintlig app (data bevaras)
-
-### Säkerhetskopiera innan uppdatering
-- Använd **Export**-funktionen i appen
-- Spara dina data till JSON-fil
-- Lagra filen säkert innan uppdatering
-
-## ❓ Felsökning
-
-### Problem: "App not installed"
-
-**Orsak**: Korrupt nedladdning eller filproblem
-
-**Lösning**:
-1. Ladda ner APK-filen igen
-2. Kontrollera att nedladdningen är komplett
-3. Försök installera från annan filhanterare
-
-### Problem: "Installation blocked"
-
-**Orsak**: Säkerhetsinställningar blockerar installation
-
-**Lösning**:
-1. Kontrollera att "Okända källor" är aktiverat
-2. Tillfälligt stäng av antivirus-app
-3. Försök installera i säkert läge
-
-### Problem: Appen kraschar vid start
-
-**Orsak**: Inkompatibel Android-version eller korrupt installation
-
-**Lösning**:
-1. Kontrollera att du har Android 5.0+
-2. Avinstallera och installera om appen
-3. Starta om enheten efter installation
-
-### Problem: Ingen app-ikon visas
-
-**Orsak**: Installationen lyckades men ikonen döljs
-
-**Lösning**:
-1. Kontrollera app-lådan (alla appar)
-2. Sök efter "Tidsregistrering" i app-menyn
-3. Kontrollera om appen är inaktiverad i inställningar
-
-## 🔧 Avancerad installation
-
-### Installation via ADB (för utvecklare)
-
+### Klona Repository
 ```bash
-# Aktivera utvecklarläge och USB-debugging först
-adb install Tidsregistrerings-Kalkylator-v1.1.62-beta.apk
+git clone https://github.com/tjelite1986/Arbetstidskalkylator.git
+cd Arbetstidskalkylator
 ```
 
-### Installation på flera enheter
+### Bygg och Installera
+```bash
+# Navigera till Android-projektet
+cd TimeReportCalculator
 
-1. **Ladda ner APK en gång**
-2. **Dela filen** via:
-   - Bluetooth
-   - E-post
-   - Molntjänst (Google Drive, OneDrive)
-3. **Installera på varje enhet** enligt instruktionerna ovan
+# Bygg debug APK
+./gradlew assembleDebug
 
-## 🆘 Support
+# Installera på ansluten enhet
+./gradlew installDebug
+```
 
-### Innan du rapporterar problem
+### Alternativt via Android Studio
+1. Öppna **Android Studio**
+2. Välj **"Open an Existing Project"**
+3. Navigera till `TimeReportCalculator/` mappen
+4. Tryck **"Run"** (▶️) för att bygga och installera
 
-1. **Kontrollera systemkrav**
-2. **Försök installera om**
-3. **Läs felsökningsguiden** ovan
+## 📱 Första Uppstart
 
-### Rapportera installationsproblem
+### Steg 1: Välkomstskärm
+- Läs igenom appöversikten
+- Tryck **"Kom igång"** för att fortsätta
 
-Om du fortfarande har problem:
+### Steg 2: Grundinställningar
+1. **Ålder/Erfarenhet**: Välj din avtalsnivå
+2. **Arbetsplatstyp**: Välj "Butik" eller "Lager"
+3. **Skattesats**: Ange din preliminärskatt (standard 30%)
 
-1. **Skapa Bug Report**: [🐛 Rapportera problem](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
+### Steg 3: Lägg till din första arbetsdag
+1. Tryck **"+"** knappen
+2. Välj **datum** från kalendern
+3. Ange **arbetstider** (start/slut)
+4. Konfigurera **raster** om nödvändigt
+5. Tryck **"Lägg till"**
 
-2. **Inkludera följande information**:
-   - Android-version
-   - Enhetsmodell
-   - Vilken installationsmetod du använde
-   - Exakt felmeddelande
-   - Skärmdump av felet (om möjligt)
+## ⚙️ Appbehörigheter
+
+Appen begär följande behörigheter:
+
+| Behörighet | Syfte | Obligatorisk |
+|------------|-------|--------------|
+| **Lagring** | Spara tidsrapporter lokalt | ✅ Ja |
+| **Internet** | Google Drive backup (frivilligt) | ❌ Nej |
+| **Konto** | Google Drive autentisering | ❌ Nej |
+
+## 🔧 Felsökning
+
+### Installation Misslyckas
+**Problem**: "Appen kan inte installeras"
+**Lösning**: 
+- Kontrollera att "Okända källor" är aktiverat
+- Se till att du har tillräckligt lagringsutrymme
+- Starta om enheten och försök igen
+
+### Appen Kraschar vid Start
+**Problem**: Appen stängs direkt efter start
+**Lösning**:
+- Kontrollera att enheten har Android 5.0+
+- Rensa appdata: Inställningar > Appar > Arbetstidskalkylator > Lagring > Rensa data
+- Avinstallera och installera om appen
+
+### Kan inte se data
+**Problem**: Tidigare data visas inte
+**Lösning**:
+- Kontrollera att du har samma version installerad
+- Försök importera backup om tillgänglig
+- Kontakta support om problemet kvarstår
+
+## 📞 Support
+
+Om du stöter på problem:
+
+1. **🐛 [Rapportera Bug](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)**
+2. **❓ [Ställ Frågor](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)**
+3. **📖 [Läs Användarguide](User-Guide)**
+
+## 🔄 Uppdateringar
+
+Appen uppdateras regelbundet. För att få senaste versionen:
+
+1. Besök **[GitHub Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases)**
+2. Ladda ner **senaste APK-fil**
+3. Installera över befintlig version (data bevaras)
 
 ---
 
-## 🎉 Nästa steg
+**🎉 Grattis! Du är nu redo att börja använda Arbetstidskalkylator.**
 
-Efter lyckad installation:
-
-1. 📖 **[Läs användarguiden →](Användarguide)** för att lära dig alla funktioner
-2. ⚙️ **Konfigurera inställningar** enligt dina behov
-3. 📝 **Börja registrera arbetstid** och beräkna löner
-
----
-
-<div align="center">
-
-**🇸🇪 Välkommen till Tidsregistrering och Löne-Kalkylator!**
-
-*Få rätt betalt för ditt arbete enligt Detaljhandelsavtalet*
-
-[![Download](https://img.shields.io/badge/📱%20Ladda%20ner-APK-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
-
-</div>
+**Nästa steg**: Läs **[Användarguide](User-Guide)** för att lära dig alla funktioner.
