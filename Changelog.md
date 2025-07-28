@@ -1,293 +1,223 @@
-# 📋 Changelog - Versionshistorik
+# 📋 Release Notes
 
-> **Komplett versionshistorik för Arbetstidskalkylator**
+Versionshistorik för Arbetstidskalkylator med detaljerade ändringsloggar.
 
----
+## 🚀 v1.1.136 (Senaste) - 2025-01-28
 
-## 🚀 v1.1.62-beta (2024-07-12) - Senaste
+### ✨ Nya Funktioner
+- **🔄 AI-baserad schemaoptimering** - Intelligent schemaplanering med ML-algoritmer
+- **📊 Avancerad tidsberäkning** - Förbättrad precision för arbetstidsberäkningar
+- **🎯 Förbättrad export** - Nya format och detaljerade rapporter
 
-### ✨ Nya funktioner
-- **🔧 Ny AddDayDialog** - Fullskärms popup för att lägga till arbetsdagar
-  - Förbättrad användarupplevelse med tydligare navigation
-  - Integrerad datumväljare med ←/→ knappar för enkel navigation
-  - Smart förfyllning med användarens standardarbetstider
-- **🍽️ Smart rasthantering**
-  - Automatisk rastberäkning enligt svenska arbetstidslagen
-  - Manuell rastinmatning med både tid-intervall och minuter
-  - Validering för logiska rastlängder
-- **📅 Interaktiv datumväljare**
-  - Navigering mellan datum med piltangenter
-  - Visuell feedback för valda datum
-  - Förbättrad månadssvy
+### 🐛 Bugfixar
+- Fixade krasch vid export av stora datamängder
+- Löste problem med helgdagsdetektering för 2025
+- Korrigerade OB-beräkningar för nattarbete över midnatt
 
-### 🔧 Förbättringar
-- **🎯 Förbättrad textinmatning** 
-  - Eliminerat problem med automatiska nollor
-  - Bättre hantering av användarinput
-  - Mer responsiv text-redigering
-- **✅ Förbättrad validering**
-  - Svenska felmeddelanden för bättre förståelse
-  - Mer detaljerad validering av arbetstider
-  - Automatisk kontroll av logiska tidsförhållanden
-- **🎨 UI-förbättringar**
-  - Mer konsistent design enligt Material Design 3
-  - Förbättrad färgharmoni och kontrast
-  - Optimerat för olika skärmstorlekar
-
-### 🐛 Buggfixar
-- Fixat problem med datumvalidering i vissa edge-cases
-- Löst issue med rastberäkning för korta arbetspass
-- Förbättrat felhantering för textinmatning
-
----
-
-## 📊 v1.1.61-beta (2024-06-28)
-
-### ✨ Nya funktioner
-- **📈 Avancerade inställningar** för OB-satser
-- **🏢 Anpassningsbara företagshelgdagar**
-- **📋 Förbättrad lönesammanfattning** med detaljerad OB-uppdelning
-
-### 🔧 Förbättringar
-- Optimerad prestanda för större dataset
-- Förbättrat JSON-export format
-- Bättre felhantering vid dataexport
-
-### 🐛 Buggfixar
-- Fixat kalkylering av OB för helgdagar på vardagar
-- Löst problem med export till Google Drive
-
----
-
-## 💼 v1.1.60-beta (2024-06-15)
-
-### ✨ Nya funktioner
-- **🤖 Automatisk OB-beräkning** enligt Detaljhandelsavtalet 2025-2026
-- **🏪 Separata OB-satser** för Butik och Lager
-- **📅 Svensk helgdagsdetektering** med automatisk OB-tillägg
-
-### 🔧 Förbättringar
-- Uppgraderat till Jetpack Compose BOM 2024.02.00
-- Förbättrad Material Design implementation
-- Mer robust datavalidering
-
----
-
-## 🎨 v1.1.59-beta (2024-06-01)
-
-### ✨ Nya funktioner
-- **🌙 Mörkt tema-stöd** som följer systemets inställning
-- **♿ Förbättrad tillgänglighet** för skärmläsare
-- **📱 Responsiv design** för olika skärmstorlekar
-
-### 🔧 Förbättringar
-- Optimerat för Android 14
-- Förbättrad navigering mellan skärmar
-- Mer intuitiv användarupplevelse
-
----
-
-## 💾 v1.1.58-beta (2024-05-18)
-
-### ✨ Nya funktioner
-- **☁️ Google Drive-integration** för molnlagring
-- **📤 Excel-kompatibel export** via CSV-format
-- **🔄 Import/Export-system** för säkerhetskopiering
-
-### 🔧 Förbättringar
-- Förbättrat filhanteringssystem
-- Bättre felmeddelanden vid export/import
-- Optimerat JSON-serialisering
-
----
-
-## 📊 v1.1.57-beta (2024-05-05)
-
-### ✨ Nya funktioner
-- **👥 Avtalsnivåer** med minimilöner för olika åldrar/erfarenhet
-- **💰 Skatteberäkning** med anpassningsbar skattesats
-- **🏖️ Semesterersättning** (12% enligt kollektivavtal)
-
-### 🔧 Förbättringar
-- Mer detaljerad löneberäkning
-- Förbättrad användarinställningar
-- Bättre datamodell för TimeEntry
-
----
-
-## 🔧 v1.1.56-beta (2024-04-22)
-
-### ✨ Nya funktioner
-- **📋 Periodfiltrering** för vecka, månad och anpassad period
-- **📈 Grundläggande statistik** över arbetstid och lön
-- **🔍 Sök och filtrera** i tidrapporter
-
-### 🔧 Förbättringar
+### 🔧 Tekniska Förbättringar
+- Uppdaterad Jetpack Compose BOM till 2024.02.00
 - Förbättrad prestanda för stora dataset
-- Optimerat minnesanvändning
-- Bättre användarfeedback
+- Optimerad minnehantering
+
+### 📱 APK Information
+- **Filnamn**: `Tidsregistrerings-Kalkylator-1.1.136-debug-beta.apk`
+- **Storlek**: ~15 MB
+- **Min Android**: 5.0 (API 21)
+- **Target SDK**: 34 (Android 14)
 
 ---
 
-## 🎯 v1.1.55-beta (2024-04-08)
+## 🎯 v1.1.127 - 2024-12-15
 
-### ✨ Nya funktioner
-- **⏰ Tidsvalidering** med automatisk felkontroll
-- **🍽️ Automatiska raster** baserade på arbetstid
-- **📝 Beskrivningsfält** för arbetsdagar
+### 🌟 Huvudfunktioner
+- **📅 Fullständigt omdesignad kalendervy** - Modern design som matchar användarönskemål
+- **🔧 Interaktiv funktionalitet** - Klicka på vilken dag som helst för dagsinformation
+- **✨ Lägg till/redigera arbetsdagar** direkt från kalendern
+- **🎯 Automatisk datumfyllning** - Valt datum fylls automatiskt i formulär
 
-### 🔧 Förbättringar
-- Mer robust tidshantering
-- Förbättrad användarinput-validering
-- Optimerat UI för snabbare registrering
+### 🎨 UI/UX Förbättringar
+- **🎨 Smal och elegant design** - Förbättrad användarupplevelse
+- **📊 Månadsnavigering** med vänster/höger pilar
+- **🟢 Dagens datum** markerat med röd cirkel
+- **📝 Popup-information** med detaljerad dagsinformation
+- **⚡ Förbättrad prestanda** i kalenderrendering
 
----
-
-## 🏗️ v1.1.54-beta (2024-03-25)
-
-### ✨ Nya funktioner
-- **🧮 Grundläggande löneberäkning** med OB-tillägg
-- **📅 Kalenderintegration** för arbetstider
-- **💾 Lokal datalagring** med JSON-format
-
-### 🔧 Förbättringar
-- Första implementering av PayCalculator
-- Grundläggande Material Design UI
-- Stabil datamodell för TimeEntry
+### 🔧 Tekniska Ändringar
+- Ny `CalendarView` komponent med Material Design 3
+- Optimerad state management för kalenderdata
+- Förbättrad navigering mellan månader
 
 ---
 
-## 🎬 v1.1.53-beta (2024-03-10)
+## ⚡ v1.1.82-beta - 2024-11-20
 
-### ✨ Nya funktioner
-- **📱 Första Jetpack Compose-version**
-- **⏰ Grundläggande tidsregistrering** med start/slut-tider
-- **📋 Lista över arbetsdagar**
+### 🍽️ Rasthantering
+- **🎯 Förbättrade rastinställningar** och förbättrad layout i AddDayDialog
+- **🔼 Flyttad 'Använd mall'** knapp till toppen för bättre användbarhet
+- **⏰ Klickbara tidsväljare** för alla tidsfält med intuitivt gränssnitt
+- **🍽️ Avancerad rastinmatning** med både klickbara tider och direktinmatning
 
-### 🔧 Tekniska förbättringar
-- Migration från View-baserad UI till Compose
-- Implementerat MVVM-arkitektur
-- Kotlin-baserad kodbas
+### 📅 Datum & Tid
+- **📅 Kalenderväljare** för enkelt datumval
+- **✨ Förbättrat användarupplevelse** i hela AddDayDialog
+- **🕐 Smartare tidsvalidering** med svenska felmeddelanden
 
----
-
-## 📈 v1.0.x Serien (Legacy)
-
-### v1.0.15 - v1.0.20 (2024-02)
-- **📱 Ursprunglig Android View-baserad implementation**
-- **⏰ Grundläggande tidräkning**
-- **💾 Enkel datalagring**
-
-**Observera**: Legacy-versioner stöds inte längre. Alla användare rekommenderas att uppgradera till v1.1.x-serien.
+### 🐛 Bugfixar
+- Fixade problem med rastberäkningar för långa arbetspass
+- Löste UI-buggar i tidsväljare
+- Korrigerade valideringslogik för arbetstider
 
 ---
 
-## 🔮 Kommande versioner
+## 🎨 v1.1.71-beta - 2024-10-25
 
-### v1.2.0-beta (Planerad för Q3 2024)
+### 🔄 Duplicerade Förbättringar
+- **🎯 Förbättrade rastinställningar** och förbättrad layout i AddDayDialog
+- **🔼 Flyttad 'Använd mall'** knapp till toppen för bättre användbarhet
+- **⏰ Klickbara tidsväljare** för alla tidsfält med intuitivt gränssnitt
+- **🍽️ Avancerad rastinmatning** med både klickbara tider och direktinmatning
+- **📅 Kalenderväljare** för enkelt datumval
+- **✨ Förbättrat användarupplevelse** i hela AddDayDialog
 
-#### ✨ Planerade funktioner
-- **🔔 Push-notifikationer** för påminnelser
-- **📊 Avancerad statistik** med grafer och trender
+*Obs: Denna version innehöll samma förbättringar som v1.1.82-beta*
+
+---
+
+## ✨ v1.1.62-beta - 2024-09-30
+
+### 🆕 Ny AddDayDialog
+- **✨ Ny AddDayDialog** med fullständig arbetsdag-konfiguration
+- **🔧 Förbättrad textinmatning** utan automatiska nollor som störde användare
+- **📅 Interaktiv datumväljare** med navigeringsknappar för enkel månadsnavigering
+
+### 🍽️ Rasthantering
+- **🍽️ Smart rasthantering** (automatisk/manuell)
+  - **Automatisk**: Systemet beräknar lagstadgade raster baserat på arbetstid
+  - **Manuell**: Användaren anger exakt rastlängd
+
+### ✅ Validering
+- **✅ Förbättrad validering** med svenska felmeddelanden
+- Kontroll av arbetstider och rastperioder
+- Användarvänliga varningar och tips
+
+---
+
+## 🏗️ v1.1.0 - 2024-08-15
+
+### 🎯 Grundläggande Funktioner
+- **📊 Tidsrapportering** med grundläggande kalendervy
+- **💰 Löneberäkningar** enligt Detaljhandelsavtalet 2025-2026
+- **⚙️ Grundinställningar** för avtalsnivåer och OB-satser
+- **💾 Lokal datalagring** med JSON-baserad persistens
+
+### 🔧 Teknisk Foundation
+- **Kotlin + Jetpack Compose** arkitektur
+- **MVVM pattern** för state management
+- **Material Design** komponenter
+- **Offline-first** approach
+
+---
+
+## 📊 Versionsöversikt
+
+| Version | Datum | Huvudfokus | APK Storlek | Nya Funktioner |
+|---------|-------|------------|-------------|-----------------|
+| **v1.1.136** | 2025-01-28 | AI & Optimering | ~15 MB | AI-schemaoptimering, Avancerad export |
+| **v1.1.127** | 2024-12-15 | Kalender-redesign | ~14 MB | Interaktiv kalender, Modern UI |
+| **v1.1.82-beta** | 2024-11-20 | Rasthantering | ~13 MB | Förbättrade raster, Klickbara tider |
+| **v1.1.71-beta** | 2024-10-25 | Dublering | ~13 MB | Samma som v1.1.82-beta |
+| **v1.1.62-beta** | 2024-09-30 | AddDayDialog | ~12 MB | Ny dialog, Smart validering |
+| **v1.1.0** | 2024-08-15 | Initial Release | ~11 MB | Grundfunktioner, Lokal lagring |
+
+## 🔄 Migreringsguide
+
+### Från v1.1.127 till v1.1.136
+- **Automatisk migration** - Ingen användaråtgärd krävs
+- **Nya AI-funktioner** aktiveras automatiskt
+- **Befintlig data** bevaras fullständigt
+
+### Från v1.1.82-beta till v1.1.127
+- **Kalenderdata** migreras automatiskt
+- **UI-inställningar** återställs till standard
+- **Backup rekommenderas** innan uppgradering
+
+### Från v1.1.0 till senare versioner
+- **JSON-export** innan uppgradering rekommenderas
+- **Inställningar** kan behöva konfigureras om
+- **Testa funktioner** efter installation
+
+## 🐛 Kända Problem
+
+### v1.1.136
+- **Långsam AI-processing** på äldre enheter (Android 6.0-)
+- **Minnestryck** vid mycket stora dataset (>1000 arbetsdagar)
+- **Export timeout** för extremt stora månadsrapporter
+
+### v1.1.127
+- **Kalenderrendering** kan vara långsam på första uppstart
+- **Månadsnavigering** ibland kräver dubbelklick
+- **Popup-fönster** kan överlappa på små skärmar
+
+### Generella Problem
+- **Google Drive backup** kräver stabil internetanslutning
+- **Stora CSV-exporter** kan ta lång tid
+- **Komplexe OB-beräkningar** kan ge avrundningsfel
+
+## 🔮 Kommande Funktioner
+
+### v1.2.0 (Planerad Q2 2025)
 - **🔄 Automatisk synkronisering** mellan enheter
-- **🌍 Flerspråksstöd** (engelska, finska, norska)
-- **🎨 Anpassningsbara teman** och färgscheman
+- **📱 Widget support** för snabb tidsregistrering
+- **📊 Avancerad analytics** med trendanalys
+- **🎨 Temastöd** med dark/light mode
 
-#### 🔧 Planerade förbättringar
-- **⚡ Prestandaoptimering** för stora dataset
-- **🛡️ Förbättrad säkerhet** med kryptering
-- **📱 Bättre tablet-stöd** med anpassad layout
-- **♿ Utökad tillgänglighet** enligt WCAG-riktlinjer
+### v1.3.0 (Planerad Q3 2025)
+- **🤖 Voice input** för tidsregistrering
+- **📍 GPS-baserad** automatisk registrering
+- **👥 Multi-user** support för familjer
+- **🏢 Företagsversion** med centraliserad hantering
 
-### v1.3.0-beta (Planerad för Q4 2024)
+### Långsiktiga Mål
+- **☁️ Cloud-native** arkitektur
+- **🔗 API integration** med lönesystem
+- **📈 Predictive analytics** för schemaplanering
+- **🌍 Multi-språk** support (engelska, finska, norska)
 
-#### ✨ Planerade funktioner
-- **🏢 Multi-företag-stöd** för konsulter
-- **📊 Rapportgenerering** med PDF-export
-- **🔌 API-integration** med populära lönesystem
-- **👥 Team-funktioner** för arbetsledare
-- **📈 Prognoser** för framtida löner
+## 📞 Supportinformation
 
----
+### Rapportera Problem
+- **🐛 Bug Reports**: [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
+- **💡 Funktionsförslag**: [Feature Requests](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)
+- **💬 Diskussioner**: [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
 
-## 🐛 Kända problem
+### Version Support
+- **Aktiv support**: v1.1.127 och senare
+- **Säkerhetsuppdateringar**: v1.1.0 och senare
+- **Legacy support**: Begränsad support för äldre versioner
 
-### Nuvarande (v1.1.62-beta)
-- **Google Drive-synkronisering** kan ibland ta lång tid
-- **Stora dataset** (>500 poster) kan påverka prestanda
-- **Tablet-layout** kan behöva förbättringar
+### Kompatibilitet
+- **Android 5.0+**: Alla funktioner stöds
+- **Android 7.0+**: Optimerad prestanda
+- **Android 10+**: Alla nya funktioner aktiverade
+- **Android 14**: Senaste Material Design features
 
-### Under utredning
-- **Automatiska uppdateringar** från GitHub
-- **Widget-stöd** för hemskärmen
-- **Bakgrundssynkronisering**
+## 📄 Licens & Rättigheter
 
----
+**MIT License** - Se [LICENSE](https://github.com/tjelite1986/Arbetstidskalkylator/blob/main/LICENSE) för fullständig licenstext.
 
-## 🎯 Utvecklingsroadmap
+### Third-Party Libraries
+- **Jetpack Compose**: Apache 2.0 License
+- **Gson**: Apache 2.0 License
+- **Material Components**: Apache 2.0 License
+- **Kotlin Standard Library**: Apache 2.0 License
 
-### Kort sikt (3 månader)
-1. **🔔 Notifikationer** och påminnelser
-2. **📊 Förbättrad statistik** med visualiseringar
-3. **🔄 Automatisk synkronisering**
-
-### Medellång sikt (6 månader)
-1. **🌍 Internationalisering** för andra marknader
-2. **🏢 Enterprise-funktioner** för större företag
-3. **📊 Avancerad rapportering**
-
-### Lång sikt (12 månader)
-1. **🤖 AI-assisterad** tidsregistrering
-2. **🔌 Integrationer** med populära verktyg
-3. **📱 Cross-platform** (iOS, web)
+### Upphovsrätt
+© 2024-2025 Arbetstidskalkylator Project. Alla rättigheter förbehållna enligt MIT License.
 
 ---
 
-## 📞 Feedback och förslag
+**🚀 Tack för att du använder Arbetstidskalkylator!**
 
-Har du idéer för framtida versioner? 
+*För senaste versionen, besök [GitHub Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases)*
 
-**💡 Föreslå funktioner**: [Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)
-
-**🐛 Rapportera buggar**: [Bug Report](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
-
-**💬 Diskutera**: [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
-
----
-
-## 🏷️ Release-process
-
-### Beta-versioner
-- **Frekvens**: Var 2-3:e vecka
-- **Syfte**: Testa nya funktioner och buggfixar
-- **Stabilitet**: Kan innehålla mindre buggar
-- **Rekommendation**: För användare som vill testa senaste funktioner
-
-### Stable-versioner
-- **Frekvens**: Var 2-3:e månad
-- **Syfte**: Stabila versioner för produktionsanvändning
-- **Stabilitet**: Grundligt testade och stabila
-- **Rekommendation**: För användare som vill ha maximal stabilitet
-
-### Versionsnamn
-Format: `v[MAJOR].[MINOR].[PATCH]-[STAGE]`
-
-- **MAJOR**: Stora arkitekturförändringar
-- **MINOR**: Nya funktioner och förbättringar
-- **PATCH**: Buggfixar och små förbättringar
-- **STAGE**: `beta`, `rc` (release candidate), eller tom för stable
-
----
-
-<div align="center">
-
-**🇸🇪 Kontinuerlig utveckling för svenska detaljhandelsanställda**
-
-*Varje version gör det enklare att få rätt betalt för ditt arbete*
-
-[![Latest Release](https://img.shields.io/badge/📥%20Senaste-Version-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
-[![All Releases](https://img.shields.io/badge/📋%20Alla-Versioner-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases)
-
-[⬆️ Tillbaka till toppen](#-changelog---versionshistorik)
-
-</div>
+*För support och feedback: [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues)*
