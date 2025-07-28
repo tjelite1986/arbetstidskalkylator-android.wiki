@@ -1,70 +1,57 @@
-# 🏠 Välkommen till Arbetstidskalkylator Wiki
+# 📊 Arbetstidskalkylator - Projektöversikt
 
-> **Din kompletta guide till att använda och utveckla appen för svenska detaljhandelsanställda**
+Välkommen till **Arbetstidskalkylator** - en professionell Android-app för svenska detaljhandelsanställda som hjälper till med tidsrapportering och löneberäkningar enligt Detaljhandelsavtalet 2025-2026.
 
-[![Android](https://img.shields.io/badge/Android-21%2B-green.svg)](https://developer.android.com)
-[![Kotlin](https://img.shields.io/badge/Kotlin-1.9.22-blue.svg)](https://kotlinlang.org)
-[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2024.02.00-brightgreen.svg)](https://developer.android.com/jetpack/compose)
+## 🚀 Snabbstart
 
-## 📖 Vad är Arbetstidskalkylator?
-
-En modern Android-app byggd med **Kotlin** och **Jetpack Compose** för att hjälpa detaljhandelsanställda att:
-
-- 📅 **Registrera arbetstid** med automatiska raster och smart validering
-- 💰 **Beräkna löner** enligt Detaljhandelsavtalet 2025-2026
-- 🤖 **Automatisk OB-beräkning** för butik och lager
-- 📊 **Exportera data** till JSON och Excel
-- ☁️ **Synkronisera** med Google Drive
-
-## 🚀 Kom igång snabbt
-
-### För användare
-1. 📱 **[Installation →](Installation)** - Ladda ner och installera appen
-2. 📖 **[Användarguide →](Användarguide)** - Lär dig använda alla funktioner
-3. ❓ **[FAQ →](FAQ)** - Vanliga frågor och svar
-
-### För utvecklare  
-1. 🔧 **[Utvecklarguide →](Utvecklarguide)** - Sätt upp utvecklingsmiljön
-2. 📚 **[API-dokumentation →](API-Dokumentation)** - Teknisk dokumentation
-3. 📋 **[Changelog →](Changelog)** - Versionshistorik
+- **📱 [Installation Guide](Installation)** - Hur du installerar appen
+- **📚 [Användarguide](User-Guide)** - Lär dig använda appen
+- **💻 [Developer Setup](Developer-Setup)** - Sätt upp utvecklingsmiljö
+- **🔧 [API Documentation](API-Documentation)** - Teknisk dokumentation
 
 ## ✨ Huvudfunktioner
 
-### 🕐 Tidsrapportering
-- **AddDayDialog** med fullskärmspopup för arbetsdagar
-- Intelligent tidsregistrering med start/sluttider
-- Automatiska raster baserade på arbetstid
-- Smart validering med svenska felmeddelanden
-- Periodfiltrering (vecka/månad/anpassad)
+### 🕐 **Tidsrapportering**
+- Interaktiv kalendervy med klickbara dagar
+- Intelligent tidsregistrering med validering
+- Smarta rastinställningar och paushantering
+- Periodfiltrering för vecka, månad eller anpassad period
 
-### 💰 Löneberäkningar
-- Automatisk OB-beräkning enligt Detaljhandelsavtalet
-- Skilda OB-satser för butik och lager  
+### 💰 **Löneberäkningar**
+- Automatisk OB-beräkning enligt Detaljhandelsavtalet 2025-2026
+- Skilda OB-satser för butik och lager
 - Skatteberäkning med anpassningsbar skattesats
-- Semesterersättning (12%)
-- Detaljerad uppdelning av grundlön och OB
+- Semesterersättning enligt kollektivavtal (12%)
+- Detaljerad uppdelning av grundlön, OB och totallön
 
-### ⚙️ Avancerade Inställningar
-- Avtalsnivåer med minimilöner för olika åldrar
+### ⚙️ **Avancerade Inställningar**
+- Avtalsnivåer med minimilöner för olika åldrar och erfarenhet
 - Anpassningsbara OB-satser för alla tidsperioder
-- Automatisk svensk helgdagsdetektering
+- Automatisk helgdagsdetektering för svenska helgdagar
 - Företagsspecifika helgdagar
-- Förbättrad textinmatning
 
-### 📁 Data & Export
+### 📁 **Data & Export**
 - Offline-funktion med lokal datalagring
 - JSON-export/import för säkerhetskopiering
-- Google Drive-integration
-- Excel-kompatibel export
+- Google Drive-integration för molnlagring
+- Excel-kompatibel export för vidare bearbetning
 
-## 🏢 Detaljhandelsavtalet 2025-2026
+## 🏗️ Teknisk Information
 
-Appen följer officiella riktlinjer från:
+- **Plattform**: Android 5.0+ (API 21)
+- **Språk**: Kotlin med Jetpack Compose
+- **Arkitektur**: MVVM med offline-first design
+- **Lagring**: Lokal JSON-baserad persistens
+- **Design**: Material Design 3
+
+## 📋 Detaljhandelsavtalet 2025-2026
+
+Appen implementerar officiella riktlinjer från:
 - Handelsanställdas förbund
 - Svensk Handel
 - Kollektivavtal för detaljhandeln
 
-### Avtalsnivåer
+### Avtalsnivåer och Minimilöner
 | Kategori | Minimilön (kr/tim) |
 |----------|-------------------|
 | 16 år | 101.48 |
@@ -77,37 +64,24 @@ Appen följer officiella riktlinjer från:
 
 ## 🔒 Integritet & Säkerhet
 
-- 🔐 Ingen data lämnar enheten utan explicit tillåtelse
-- 💾 Lokal lagring av känslig löne- och tidsinformation
-- ☁️ Frivillig molnsynkronisering via Google Drive
-- 🚫 Inga annonser eller tracking
-- 📖 Öppen källkod för full transparens
+- **🔐 Ingen data lämnar enheten** utan din explicit tillåtelse
+- **💾 Lokal lagring** av all känslig löne- och tidsinformation
+- **☁️ Frivillig molnsynkronisering** via Google Drive
+- **🚫 Inga annonser** eller tracking av användarbeteende
+- **📖 Öppen källkod** för full transparens
 
-## 🆘 Behöver du hjälp?
+## 🤝 Bidra till Projektet
 
-- **🐛 Buggrapporter**: [Skapa Bug Report](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
-- **💡 Funktionsförslag**: [Skapa Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)  
-- **❓ Allmänna frågor**: [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
+- **🐛 [Rapportera problem](https://github.com/tjelite1986/Arbetstidskalkylator/issues)**
+- **💡 [Föreslå funktioner](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)**
+- **💬 [Diskussioner](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)**
 
-## 📚 Wiki-innehåll
+## 📄 Licens
 
-| Sida | Beskrivning |
-|------|-------------|
-| **[Installation](Installation)** | Systemkrav, nedladdning och installation |
-| **[Användarguide](Användarguide)** | Komplett guide med screenshots |
-| **[Utvecklarguide](Utvecklarguide)** | Utvecklingsmiljö och byggprocess |
-| **[API-dokumentation](API-Dokumentation)** | Teknisk dokumentation och arkitektur |
-| **[FAQ](FAQ)** | Vanliga frågor och felsökning |
-| **[Changelog](Changelog)** | Versionshistorik och uppdateringar |
+Detta projekt är licensierat under **MIT License**.
 
 ---
 
-<div align="center">
-
-**🇸🇪 Byggt med ❤️ för svenska detaljhandelsanställda**
+🇸🇪 **Byggt med ❤️ för svenska detaljhandelsanställda**
 
 *Hjälper dig att få rätt betalt för ditt arbete enligt Detaljhandelsavtalet*
-
-[![Download](https://img.shields.io/badge/📱%20Ladda%20ner-APK-brightgreen?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest)
-
-</div>
