@@ -1,370 +1,278 @@
-# ❓ FAQ - Vanliga frågor
+# ❓ Vanliga Frågor (FAQ)
 
-> **Svar på de mest förekommande frågorna om Arbetstidskalkylator**
+Svar på de vanligaste frågorna om Arbetstidskalkylator.
 
-## 🚀 Installation och komma igång
+## 📱 Installation & Setup
 
-### Hur installerar jag appen?
+### F: Vilka Android-versioner stöds?
+**S:** Appen fungerar på Android 5.0 (API 21) och senare. För bästa prestanda rekommenderas Android 7.0+.
 
-**Svar**: Ladda ner senaste APK-fil från [GitHub Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases/latest) och följ [installationsguiden](Installation).
+### F: Varför kan jag inte installera APK-filen?
+**S:** Du behöver aktivera "Installation från okända källor":
+- **Android 8.0+**: Inställningar > Säkerhet > Installera okända appar > [Välj app] > Tillåt
+- **Android 7.1-**: Inställningar > Säkerhet > Okända källor (aktivera)
 
-**Systemkrav**: Android 5.0+ och 15 MB lagringsutrymme.
+### F: Hur mycket lagringsutrymme behövs?
+**S:** Appen kräver cirka 15 MB för installation. Ytterligare utrymme behövs för tidsdata (vanligtvis under 1 MB per år).
 
-### Varför finns inte appen i Play Store?
+### F: Fungerar appen offline?
+**S:** Ja! All grundfunktionalitet fungerar utan internetanslutning. Internet behövs endast för Google Drive backup.
 
-**Svar**: Appen distribueras direkt via GitHub för att:
-- Undvika Play Store-avgifter och policy-begränsningar
-- Ge snabbare uppdateringar
-- Behålla full kontroll över utveckling och distribution
-- Säkerställa transparens genom öppen källkod
+## ⏰ Tidsregistrering
 
-### Är appen säker att installera?
+### F: Kan jag registrera arbetstider retroaktivt?
+**S:** Ja, du kan lägga till arbetsdagar för vilket datum som helst. Välj bara önskat datum i kalendern.
 
-**Svar**: Ja! Appen är:
-- **Öppen källkod** - alla kan granska koden
-- **Lokal datalagring** - ingen data skickas till externa servrar
-- **Inga annonser** eller tracking
-- **Regelbundet uppdaterad** med säkerhetsförbättringar
+### F: Hur hanterar jag arbetspass över midnatt?
+**S:** 
+1. Ange starttid (ex: 22:00)
+2. Ange sluttid nästa dag (ex: 06:00)
+3. Appen beräknar automatiskt tiden över midnatt
 
----
+### F: Kan jag ändra en redan registrerad dag?
+**S:** Ja! Klicka på dagen i kalendern och välj "Redigera" för att ändra arbetstider, raster eller beskrivning.
 
-## 💰 Löneberäkning och OB
+### F: Vad händer om jag glömmer registrera raster?
+**S:** Du kan välja mellan:
+- **Automatiska raster**: Systemet beräknar lagstadgade raster
+- **Manuella raster**: Ange exakt rastlängd
+- **Inga raster**: För korta arbetspass under 6 timmar
 
-### Stämmer OB-beräkningen med mitt kollektivavtal?
+### F: Hur fungerar automatiska raster?
+**S:** Baserat på Arbetsmiljöverkets regler:
+- **6-8 timmar**: 30 minuters rast
+- **8+ timmar**: 60 minuters rast
+- **Under 6 timmar**: Ingen obligatorisk rast
 
-**Svar**: Appen följer **Detaljhandelsavtalet 2025-2026** med officiella OB-satser:
+## 💰 Löneberäkningar
 
-**Butik**:
+### F: Varför stämmer inte min lön med appens beräkning?
+**S:** Kontrollera följande:
+1. **Avtalsnivå**: Rätt ålder/erfarenhetsnivå vald
+2. **Arbetsplatstyp**: "Butik" vs "Lager" har olika OB-satser
+3. **Lokala avtal**: Ditt företag kan ha högre löner än grundavtalet
+4. **OB-satser**: Kontrollera att tidsperioderna stämmer
+
+### F: Vad är OB-tillägg och när gäller de?
+**S:** OB (obekväm arbetstid) är extra ersättning för arbete utanför normaltid:
+
+**Butik:**
 - Mån-fre 18:15-20:00: +50%
 - Mån-fre efter 20:00: +70%
 - Lördag efter 12:00: +100%
-- Söndag/helgdagar: +100%
+- Söndag: +100%
+- Helgdagar: +100%
 
-**Lager**:
+**Lager:**
 - Mån-fre 06:00-07:00: +40%
 - Mån-fre 18:00-23:00: +40%
 - Mån-fre 23:00-06:00: +70%
-- Lördag dag: +40%, natt: +70%
-- Söndag/helgdagar: +100%
+- Lördag 06:00-23:00: +40%
+- Söndag: +100%
+- Helgdagar: +100%
 
-### Kan jag använda appen för andra branscher?
+### F: Inkluderas semesterersättning?
+**S:** Ja, 12% semesterersättning läggs automatiskt till bruttolönen enligt kollektivavtal.
 
-**Svar**: Appen är optimerad för detaljhandeln, men du kan:
-- **Anpassa OB-satser** i Avancerade inställningar
-- **Ändra grundlöner** för din bransch
-- **Lägga till egna helgdagar**
+### F: Hur beräknas skatten?
+**S:** Appen använder din inställda preliminärskatt (standard 30%) för att beräkna nettolön. Detta är endast en uppskattning.
 
-Den kommer dock inte ha branschspecifika regler för andra områden.
+### F: Vilka avtalsnivåer finns?
+**S:** Baserat på Detaljhandelsavtalet 2025-2026:
+- **16 år**: 101,48 kr/h
+- **17 år**: 103,95 kr/h  
+- **18 år**: 155,51 kr/h
+- **19 år**: 157,44 kr/h
+- **1 års erfarenhet**: 160,95 kr/h
+- **2 års erfarenhet**: 162,98 kr/h
+- **3+ års erfarenhet**: 165,84 kr/h
 
-### Varför får jag fel OB-beräkning?
+## 📊 Funktioner & Användning
 
-**Kontrollera**:
-1. **Arbetsplatstyp**: Har du valt Butik eller Lager korrekt?
-2. **Datum och tider**: Är de rätt angivna?
-3. **Helgdagar**: Kontrollera att svenska helgdagar är aktiverade
-4. **Avtalsnivå**: Har du valt rätt ålder/erfarenhetsnivå?
+### F: Vad är arbetsmallar och hur använder jag dem?
+**S:** Mallar sparar återkommande arbetspass:
+1. Fyll i en komplett arbetsdag
+2. Tryck "Spara som mall"
+3. Ge mallen ett namn (ex: "Helgdag Butik")
+4. Använd "Använd mall" för att snabbt fylla i liknande dagar
 
-### Hur fungerar helgdagsberäkning?
+### F: Kan jag se statistik för olika perioder?
+**S:** Ja! Statistikskärmen visar:
+- **Daglig** sammanfattning
+- **Veckovis** uppdelning  
+- **Månadsrapporter**
+- **Anpassade perioder**
 
-**Svar**: 
-- **Svenska helgdagar** detekteras automatiskt (jul, midsommar, etc.)
-- **Företagshelgdagar** kan läggas till manuellt
-- **100% OB-tillägg** på alla helgdagar enligt avtalet
-- **Röd dag = helgdag** oavsett veckodag
+### F: Vilka helgdagar känner appen igen?
+**S:** Alla officiella svenska helgdagar:
+- Nyårsdagen, Trettondedag jul
+- Långfredag, Annandag påsk, Kristi himmelsfärd
+- Första maj, Nationaldagen
+- Midsommarafton, Alla helgons dag
+- Julafton, Juldagen, Nyårsafton
+
+Plus möjlighet att lägga till företagsspecifika helgdagar.
+
+## 💾 Data & Backup
+
+### F: Var lagras mina data?
+**S:** All data lagras lokalt på din enhet i appens privata mapp. Ingen data skickas automatiskt till externa servrar.
+
+### F: Kan jag flytta data till en ny telefon?
+**S:** Ja, på två sätt:
+1. **JSON Export/Import**: Exportera till fil, kopiera till ny enhet
+2. **Google Drive**: Automatisk backup och återställning
+
+### F: Hur ofta ska jag göra backup?
+**S:** Rekommendationer:
+- **Månadsvis**: Manual JSON-export
+- **Automatiskt**: Google Drive backup (dagligen/veckovis)
+- **Innan uppdateringar**: Alltid göra backup först
+
+### F: Vad händer om jag förlorar min telefon?
+**S:** Om du har Google Drive backup aktiverat:
+1. Installera appen på ny enhet
+2. Gå till Import > "Återställ från Google Drive"
+3. Välj senaste backup-fil
+4. All data återställs automatiskt
+
+### F: Kan jag exportera data till Excel?
+**S:** Ja! Använd CSV-export för att öppna i Excel/Google Sheets:
+1. Gå till Export-skärmen
+2. Välj "Excel-kompatibel CSV"
+3. Öppna filen i valfritt kalkylprogram
+
+## 🔧 Tekniska Problem
+
+### F: Appen kraschar när jag startar den
+**S:** Prova följande:
+1. **Starta om** enheten
+2. **Rensa app-cache**: Inställningar > Appar > Arbetstidskalkylator > Lagring > Rensa cache
+3. **Rensa app-data**: Samma som ovan men "Rensa data" (⚠️ raderar all data)
+4. **Ominstallera** appen
+
+### F: Kalendern laddar långsamt
+**S:** Detta kan hända första gången eller med mycket data:
+1. Vänta tills initial laddning är klar
+2. Starta om appen om problemet kvarstår
+3. Kontrollera att enheten har tillräckligt RAM
+
+### F: Export/Import fungerar inte
+**S:** Kontrollera:
+1. **Tillräckligt lagringsutrymme** på enheten
+2. **Filbehörigheter** - appen behöver åtkomst till lagring
+3. **Korrekt filformat** - endast JSON för import
+4. **Fil inte skadad** - testa med nyare backup
+
+### F: Google Drive backup fungerar inte
+**S:** Troubleshooting:
+1. **Internetanslutning** - stabil WiFi eller mobildata
+2. **Google-konto** - logga ut och in igen
+3. **Drive-utrymme** - kontrollera att det finns plats
+4. **App-behörigheter** - tillåt Google Drive åtkomst
+
+## 📈 Avancerade Funktioner
+
+### F: Kan jag anpassa OB-satserna?
+**S:** Ja, i Avancerade inställningar kan du:
+- Ändra alla OB-satser per kategori
+- Lägga till nya tidsperioder
+- Skapa företagsspecifika regler
+
+### F: Finns det widgets för hemskärmen?
+**S:** Inte i nuvarande version, men det är planerat för v1.2.0.
+
+### F: Kan flera personer använda samma app?
+**S:** För närvarande stöds endast en användare per installation. Multi-user support planeras för v1.3.0.
+
+### F: Går det att synkronisera mellan enheter?
+**S:** Endast via manuell backup/restore. Automatisk synkronisering mellan enheter planeras för framtida versioner.
+
+## 🔄 Uppdateringar
+
+### F: Hur uppdaterar jag appen?
+**S:** 
+1. Besök [GitHub Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases)
+2. Ladda ner senaste APK-fil
+3. Installera över befintlig version (data bevaras)
+
+### F: Kommer mina data att försvinna vid uppdatering?
+**S:** Nej, data bevaras mellan uppdateringar. Men gör alltid backup före större uppdateringar.
+
+### F: Vilken version har jag?
+**S:** Kontrollera i appen:
+- Gå till Inställningar
+- Scrolla ner till "Om appen"
+- Versionnummer visas där
+
+## 💼 Juridiskt & Kollektivavtal
+
+### F: Är löneberäkningarna juridiskt bindande?
+**S:** Nej, appen är endast ett hjälpmedel. Ditt anställningsavtal och företagets lokala avtal gäller alltid.
+
+### F: Vad händer om kollektivavtalet ändras?
+**S:** Appen uppdateras regelbundet med nya avtalssatser. Kontrollera för uppdateringar när nya avtal träder i kraft.
+
+### F: Kan jag använda appen som bevis i lönedisputer?
+**S:** Appen kan vara till hjälp för egen dokumentation, men officiella lönebesked från arbetsgivaren gäller juridiskt.
+
+## 🆘 Support & Hjälp
+
+### F: Var hittar jag mer hjälp?
+**S:** 
+- **📖 [Användarguide](User-Guide)** - Detaljerad manual
+- **💻 [Developer Setup](Developer-Setup)** - För tekniska frågor
+- **🐛 [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues)** - Rapportera problem
+- **💬 [Diskussioner](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)** - Frågor och förslag
+
+### F: Kan jag föreslå nya funktioner?
+**S:** Absolut! Använd [Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml) för att föreslå förbättringar.
+
+### F: Hur rapporterar jag en bugg?
+**S:** Använd [Bug Report](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml) och inkludera:
+- Android-version
+- App-version  
+- Detaljerad beskrivning av problemet
+- Steg för att återskapa felet
+
+### F: Finns appen på Google Play Store?
+**S:** Inte för närvarande. Appen distribueras via GitHub Releases som APK-fil.
+
+### F: Kostar appen något?
+**S:** Nej, Arbetstidskalkylator är helt gratis och öppen källkod (MIT-licens).
+
+## 🔮 Framtida Funktioner
+
+### F: Vad kommer i nästa version?
+**S:** Planerat för **v1.2.0** (Q2 2025):
+- Widget-support för hemskärmen
+- Automatisk synkronisering mellan enheter
+- Avancerad analytics med trendanalys
+- Dark/Light mode themes
+
+### F: Kommer appen att finnas på engelska?
+**S:** Multi-språkstöd (engelska, finska, norska) är planerat för framtiden, men inget datum är satt ännu.
+
+### F: Planeras företagsversion?
+**S:** Ja, en företagsversion med centraliserad hantering är under övervägande för v1.3.0.
 
 ---
 
-## 📅 Tidsregistrering
+## 🔍 Hittade du inte svar på din fråga?
 
-### Hur registrerar jag arbetstid snabbast?
+**Kontakta oss:**
+- **🐛 [Rapportera Problem](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)**
+- **💡 [Föreslå Funktioner](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)**
+- **💬 [Diskussioner](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)**
 
-**Snabbguide**:
-1. Tryck **➕**-knappen
-2. **Välj datum** (förinställt på idag)
-3. **Ange tider** (förfyllt med dina standardtider)
-4. **Välj rast**: Automatisk (rekommenderat) eller manuell
-5. **Tryck "Lägg till"**
-
-**Tips**: Ställ in standardarbetstider i Inställningar för snabbare registrering.
-
-### Vad är skillnaden mellan automatisk och manuell rast?
-
-**Automatisk rast** (rekommenderad):
-- **6+ timmar**: 30 min rast
-- **8+ timmar**: 45 min rast
-- Följer svenska arbetstidslagen
-
-**Manuell rast**:
-- Du anger exakt rasttid
-- Antingen start/slut-tider eller antal minuter
-- Använd när du har ovanliga rastmönster
-
-### Kan jag ändra gamla registreringar?
-
-**Svar**: Ja! 
-1. **Tryck på dagen** i listan
-2. **Uppdatera information** i samma dialog som när du lade till
-3. **Spara** - alla beräkningar uppdateras automatiskt
-
-### Varför får jag felmeddelanden när jag registrerar?
-
-**Vanliga fel och lösningar**:
-- **"Sluttid måste vara efter starttid"**: Kontrollera att tiderna är logiska
-- **"Arbetstid över 12 timmar"**: Dubbelkolla att tider är korrekta
-- **"Rast längre än arbetstid"**: Minska rasttiden
-- **"Datum i framtiden"**: Välj ett giltigt datum
+**Relaterade Guider:**
+- **🏠 [Hem](Home)** - Projektöversikt
+- **📱 [Installation](Installation)** - Installationsguide  
+- **📚 [Användarguide](User-Guide)** - Fullständig manual
+- **🔧 [API Documentation](API-Documentation)** - Teknisk dokumentation
 
 ---
 
-## 📊 Data och export
+**💡 Tips:** Lägg till denna sida som bokmärke för snabb åtkomst till vanliga frågor!
 
-### Hur säkerhetskopierar jag min data?
-
-**Rekommenderad metod**:
-1. **Meny** > **Exportera data**
-2. **Välj JSON-format** (bevarar all information)
-3. **Spara lokalt** eller **Google Drive**
-4. **Exportera regelbundet** (t.ex. veckovis)
-
-### Vilken skillnad är det mellan JSON och Excel-export?
-
-**JSON-export**:
-- **Komplett data** med alla inställningar
-- **Kan importeras tillbaka** till appen
-- **Säkerhetskopia** för återställning
-
-**Excel-export**:
-- **CSV-format** som öppnas i Excel/Numbers
-- **Läsbar tabell** med datum, tider, löner
-- **Inte möjlig att importera tillbaka**
-
-### Förlorar jag data när jag uppdaterar appen?
-
-**Svar**: Nej! 
-- All data **lagras lokalt** på enheten
-- **Uppdateringar påverkar inte** befintliga registreringar
-- **Rekommendation**: Exportera som säkerhet innan stora uppdateringar
-
-### Kan jag synkronisera mellan flera enheter?
-
-**Nuvarande lösning**:
-- **Manuell synkronisering** via export/import
-- **Google Drive** för molnlagring av säkerhetskopior
-
-**Framtida planer**:
-- Automatisk synkronisering mellan enheter planeras
-- Se [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues) för progress
-
----
-
-## ⚙️ Inställningar och anpassning
-
-### Vilken avtalsnivå ska jag välja?
-
-**Baserat på ålder och erfarenhet**:
-- **16 år**: 101.48 kr/tim
-- **17 år**: 103.95 kr/tim  
-- **18 år**: 155.51 kr/tim
-- **19 år**: 157.44 kr/tim
-- **1 års erfarenhet**: 160.95 kr/tim
-- **2 års erfarenhet**: 162.98 kr/tim
-- **3+ års erfarenhet**: 165.84 kr/tim
-
-**Obs**: Detta är **minimilöner** enligt avtalet. Din verkliga lön kan vara högre.
-
-### Kan jag ändra skattesatsen?
-
-**Svar**: Ja!
-1. **Inställningar** > **Skattesats**
-2. **Ange din faktiska skattesats** (standard: 30%)
-3. **Används för nettolöneberäkning**
-
-**Tips**: Kontrollera din senaste lönespecifikation för korrekt skattesats.
-
-### Hur lägger jag till företagshelgdagar?
-
-**Steg-för-steg**:
-1. **Inställningar** > **Helgdagar**
-2. **"Lägg till anpassad helgdag"**
-3. **Ange datum och namn** (t.ex. "Företagsfest")
-4. **Spara** - får automatiskt 100% OB-tillägg
-
----
-
-## 🔧 Tekniska problem
-
-### Appen kraschar när jag öppnar den
-
-**Felsökning**:
-1. **Starta om enheten**
-2. **Kontrollera Android-version** (kräver 5.0+)
-3. **Avinstallera och installera om** appen
-4. **Frigör lagringsutrymme** (minst 50 MB ledigt)
-
-Om problemet kvarstår: [Rapportera bugg](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
-
-### Appen känns långsam
-
-**Optimeringstips**:
-1. **Starta om appen** regelbundet
-2. **Exportera gamla data** och rensa listan
-3. **Stäng andra appar** som kör i bakgrunden
-4. **Uppdatera till senaste version**
-
-### Kan inte exportera filer
-
-**Kontrollera**:
-1. **Tillstånd**: Har appen filåtkomst-rättigheter?
-2. **Lagringsutrymme**: Finns tillräckligt ledigt utrymme?
-3. **Google Drive**: Är du inloggad (för molnexport)?
-
-**Lösning**: Gå till Android-inställningar > Appar > Tidsregistrering > Behörigheter
-
-### Google Drive-synkronisering fungerar inte
-
-**Felsökning**:
-1. **Kontrollera internetanslutning**
-2. **Logga in på Google Drive** i appen
-3. **Kontrollera Google Drive-utrymme**
-4. **Försök exportera lokalt först**
-
----
-
-## 📱 Användning och tips
-
-### Finns det genvägar för snabbare användning?
-
-**Ja! Här är de bästa tipsen**:
-- **Standardtider**: Ställ in dina vanliga arbetstider
-- **Automatiska raster**: Låt appen beräkna raster åt dig
-- **Kopiera föregående dag**: Dubbeltryck på datum för samma tider
-- **Veckoexport**: Exportera data varje söndag
-
-### Kan jag se statistik över min arbetstid?
-
-**Nuvarande funktioner**:
-- **Periodfilter**: Visa vecka, månad eller anpassad period
-- **Lönesammanfattning**: Total arbetstid och lön
-- **OB-uppdelning**: Detaljer per OB-typ
-
-**Kommande funktioner**:
-- Grafer och trendanalys
-- Jämförelser mellan perioder
-- Se [Feature Requests](https://github.com/tjelite1986/Arbetstidskalkylator/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
-
-### Stöder appen mörkt tema?
-
-**Svar**: Ja! Appen följer systemets tema-inställning:
-- **Ljust tema**: Standard
-- **Mörkt tema**: Aktiveras automatiskt när Android använder mörkt tema
-
-### Kan jag få påminnelser att registrera arbetstid?
-
-**Nuvarande status**: Påminnelse-funktionen är under utveckling
-**Workaround**: Ställ in en påminnelse i din telefons kalender-app
-
----
-
-## 🆘 Support och hjälp
-
-### Var rapporterar jag buggar?
-
-**GitHub Issues** (rekommenderat):
-1. Gå till [Bug Reports](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
-2. Fyll i mall med:
-   - Android-version
-   - Appversion  
-   - Steg för att reproducera
-   - Förväntad vs faktisk funktion
-
-### Hur föreslår jag nya funktioner?
-
-**Feature Requests**:
-1. Kontrollera [befintliga förslag](https://github.com/tjelite1986/Arbetstidskalkylator/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
-2. Skapa [ny Feature Request](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=feature_request.yml)
-3. Beskriv tydligt vad funktionen ska göra och varför
-
-### Kan jag bidra till utvecklingen?
-
-**Ja! Alla bidrag välkomnas**:
-- **Koda**: Se [Utvecklarguide](Utvecklarguide)
-- **Testa**: Rapportera buggar och föreslå förbättringar
-- **Dokumentera**: Förbättra wiki och användarguider
-- **Översätta**: Hjälp med andra språk (framtida funktion)
-
-### Var kan jag diskutera med andra användare?
-
-**Community**:
-- [GitHub Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions) - Allmänna frågor och diskussioner
-- [Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues) - Buggar och funktionsförslag
-
----
-
-## 🔄 Uppdateringar och versioner
-
-### Hur vet jag när det finns uppdateringar?
-
-**Metoder**:
-1. **Manuell kontroll**: Besök [Releases](https://github.com/tjelite1986/Arbetstidskalkylator/releases) regelbundet
-2. **Watch repository**: Klicka "Watch" på GitHub för notifikationer
-3. **Follow utvecklare**: [@tjelite1986](https://github.com/tjelite1986)
-
-**Kommande**: Automatiska uppdateringsnotifikationer i appen
-
-### Vad betyder "beta"-versioner?
-
-**Beta-versioner**:
-- **Nya funktioner** som testas
-- **Kan innehålla buggar** som inte upptäckts ännu
-- **Feedback välkommen** för förbättringar
-- **Rekommenderas** för användare som vill testa ny funktionalitet
-
-**Stable-versioner**: Kommer senare med grundligt testade funktioner
-
-### Behöver jag säkerhetskopiera innan uppdatering?
-
-**Rekommenderat**:
-- **Exportera till JSON** innan större uppdateringar
-- **Data försvinner normalt inte**, men säkerhet först
-- **Testa ny version** innan du förlitar dig helt på den
-
----
-
-## 🏢 Företag och arbetsgivare
-
-### Kan vårt företag använda appen officiellt?
-
-**Svar**: Ja, men observera:
-- **Öppen källkod** - gratis att använda
-- **Inget officiellt support** från utvecklare
-- **Företag ansvarar själva** för korrekthet i löneberäkningar
-- **Rekommenderas** som kompletterande verktyg, inte ersättning för officiella lönesystem
-
-### Kan appen integreras med våra lönesystem?
-
-**Nuvarande**: Nej, appen är fristående
-**Möjlighet**: Export till Excel kan importeras i många lönesystem
-**Framtid**: API-integration kan utvecklas på förfrågan
-
-### Är appen GDPR-kompatibel?
-
-**Ja**:
-- **Lokal datalagring** - ingen automatisk molnuppladdning
-- **Användaren kontrollerar** all dataexport
-- **Ingen tracking** eller användarprofiler
-- **Öppen källkod** för transparens
-
----
-
-<div align="center">
-
-**🇸🇪 Har du fler frågor?**
-
-*Kontakta oss via GitHub för snabbt svar*
-
-[![Questions](https://img.shields.io/badge/❓%20Fler%20frågor-Discussions-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
-[![Bug Report](https://img.shields.io/badge/🐛%20Rapportera-Problem-red?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator/issues/new?template=bug_report.yml)
-
-[⬆️ Tillbaka till toppen](#-faq---vanliga-frågor)
-
-</div>
+*Senast uppdaterad: 2025-01-28*
