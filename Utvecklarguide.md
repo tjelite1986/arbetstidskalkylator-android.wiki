@@ -1,441 +1,402 @@
-# 🔧 Utvecklarguide
+# 💻 Developer Setup
 
-> **Komplett guide för att sätta upp utvecklingsmiljön och bidra till projektet**
+Komplett guide för att sätta upp utvecklingsmiljö för Arbetstidskalkylator.
 
-## 🛠️ Utvecklingsmiljö
+## 🔧 Förutsättningar
 
 ### Systemkrav
+- **Windows 10+**, **macOS 10.14+**, eller **Linux (Ubuntu 18.04+)**
+- **8 GB RAM** (16 GB rekommenderat)
+- **20 GB** ledigt diskutrymme
+- **Internet** för nedladdning av dependencies
 
-- **☕ JDK**: OpenJDK 17 (inkluderad i projektet: `jdk-17.0.2/`)
-- **📱 Android SDK**: Version 34 (inkluderad: `android-sdk/`)
-- **🏗️ Gradle**: Version 8.1 (använd systeminstallation)
-- **💻 IDE**: Android Studio Iguana eller senare (rekommenderat)
+### Nödvändig Programvara
 
-### Utvecklingsverktyg
+| Verktyg | Version | Nedladdning |
+|---------|---------|-------------|
+| **Android Studio** | 2023.1+ (Hedgehog) | [developer.android.com](https://developer.android.com/studio) |
+| **JDK** | 11 eller 17 | Inkluderad med Android Studio |
+| **Git** | 2.30+ | [git-scm.com](https://git-scm.com/) |
+| **Android SDK** | API 21-34 | Via Android Studio SDK Manager |
 
-- **Build Tools**: Android build tools 33.0.1 och 34.0.0
-- **Compile SDK**: 34
-- **Min SDK**: 21 (Android 5.0)
-- **Target SDK**: 34
+## 📥 Installation & Setup
 
-## 🚀 Kom igång
+### Steg 1: Installera Android Studio
 
-### 1. Klona repository
+1. **Ladda ner** Android Studio från officiella sidan
+2. **Kör** installationsprogrammet med standardinställningar
+3. **Starta** Android Studio första gången
+4. **Välj** "Standard" installation i setup-wizard
+5. **Vänta** på att SDK-komponenter laddas ner
+
+### Steg 2: Konfigurera SDK
+
+**Öppna SDK Manager:**
+- **Windows/Linux**: File → Settings → Appearance & Behavior → System Settings → Android SDK
+- **macOS**: Android Studio → Preferences → Appearance & Behavior → System Settings → Android SDK
+
+**Installera nödvändiga komponenter:**
+
+**SDK Platforms:**
+- ✅ Android 14 (API 34) - Target SDK
+- ✅ Android 13 (API 33)
+- ✅ Android 12 (API 31)
+- ✅ Android 11 (API 30)
+- ✅ Android 5.0 (API 21) - Minimum SDK
+
+**SDK Tools:**
+- ✅ Android SDK Build-Tools 34.0.0
+- ✅ Android Emulator
+- ✅ Android SDK Platform-Tools
+- ✅ Intel x86 Emulator Accelerator (HAXM) (Windows/macOS)
+
+### Steg 3: Klona Repository
 
 ```bash
+# Klona projekt
 git clone https://github.com/tjelite1986/Arbetstidskalkylator.git
+
+# Navigera till projektmapp
 cd Arbetstidskalkylator
+
+# Kontrollera branch
+git branch -a
+
+# Växla till main branch (om inte redan aktiv)
+git checkout main
 ```
 
-### 2. Projektstruktur
+### Steg 4: Öppna Projekt i Android Studio
 
+1. **Starta** Android Studio
+2. **Välj** "Open an existing Android Studio project"
+3. **Navigera** till `Arbetstidskalkylator/TimeReportCalculator/`
+4. **Välj** projektmappen och tryck "OK"
+5. **Vänta** på Gradle sync (kan ta 5-10 minuter första gången)
+
+## 🏗️ Projektstruktur
+
+### Root Directory
 ```
-📂 Arbetstidskalkylator/
-├── 📁 TimeReportCalculator/     # Huvudapp (Kotlin + Compose)
-│   ├── 📁 app/src/main/java/com/example/timereportcalculator/
-│   │   ├── 📁 data/            # Datamodeller
-│   │   ├── 📁 ui/              # UI komponenter
-│   │   ├── 📁 calculator/      # Affärslogik
-│   │   ├── 📁 export/          # Exportfunktioner
-│   │   └── 📁 debug/           # Debug-verktyg
-│   ├── 📄 build.gradle.kts     # App-specifik byggkonfiguration
-│   └── 📄 gradle.properties    # Gradle-inställningar
-├── 📁 MyAndroidApp/            # Enkel Java-app
-├── 📁 SimpleNotePad/           # Anteckningsapp
-├── 📁 webserver/               # Web-baserad kalkylator
-├── 📁 android-sdk/             # Android SDK (lokal)
-├── 📁 jdk-17.0.2/              # OpenJDK 17 (lokal)
-└── 📄 CLAUDE.md                # AI-assistensinstruktioner
+Arbetstidskalkylator/
+├── TimeReportCalculator/          # Android projekt
+│   ├── app/                       # Huvudapplikation
+│   ├── build.gradle              # Projekt build-konfiguration
+│   ├── gradle.properties         # Gradle inställningar
+│   └── settings.gradle           # Projekt moduler
+├── docs/                         # Projektdokumentation
+├── assets/                       # Bilder och resurser
+├── releases/                     # APK filer och releases
+├── README.md                     # Projektöversikt
+└── CLAUDE.md                     # Utvecklingsguide
 ```
 
-### 3. Sätt upp Android Studio
+### App Module (`app/`)
+```
+app/
+├── src/main/java/com/example/timereportcalculator/
+│   ├── MainActivity.kt           # Huvudaktivitet
+│   ├── MainApp.kt               # App-entry point
+│   ├── TimeReportApp.kt         # App-konfiguration
+│   ├── data/                    # Datamodeller och business logic
+│   │   ├── TimeEntry.kt         # Huvuddatamodell
+│   │   ├── Settings.kt          # App-inställningar
+│   │   ├── HolidayManager.kt    # Helgdagshantering
+│   │   └── ...
+│   ├── ui/                      # Användarupplevelse
+│   │   ├── components/          # Återanvändbara komponenter
+│   │   │   ├── AddDayDialog.kt
+│   │   │   ├── CalendarView.kt
+│   │   │   └── ...
+│   │   ├── screens/             # Huvudskärmar
+│   │   │   ├── HomeScreen.kt
+│   │   │   ├── StatisticsScreen.kt
+│   │   │   └── ...
+│   │   └── theme/               # Material Design tema
+│   ├── calculator/              # Löneberäkningar
+│   │   └── PayCalculator.kt
+│   ├── export/                  # Data export/import
+│   │   ├── FileManager.kt
+│   │   └── BackupManager.kt
+│   └── navigation/              # App navigation
+└── src/main/res/                # Android resurser
+    ├── values/                  # Strings, colors, themes
+    └── xml/                     # Konfigurationsfiler
+```
 
-1. **Öppna Android Studio**
-2. **Välj "Open an Existing Project"**
-3. **Navigera till projektmappen** och välj `TimeReportCalculator/`
-4. **Vänta på Gradle sync**
+## 📱 Konfigurera Test Environment
 
-### 4. Konfigurera SDK-sökvägar
+### Skapa Virtual Device (AVD)
 
-Android Studio bör automatiskt hitta SDK:n, men om inte:
+1. **Öppna** AVD Manager: Tools → AVD Manager
+2. **Tryck** "Create Virtual Device"
+3. **Välj** enhet (rekommenderat: Pixel 7 Pro)
+4. **Välj** API Level 34 (Android 14)
+5. **Konfigurera** AVD:
+   - Name: `Arbetstid_Test_API34`
+   - RAM: 4096 MB
+   - Storage: 16 GB
+6. **Skapa** och starta emulatorn
 
-1. **File** > **Project Structure** > **SDK Location**
-2. **Android SDK Location**: `/path/to/project/android-sdk`
-3. **JDK Location**: `/path/to/project/jdk-17.0.2`
+### Fysisk Enhet
 
-## 🏗️ Byggprocess
+**Aktivera Developer Options:**
+1. Gå till **Settings** → **About phone**
+2. **Tryck** "Build number" 7 gånger
+3. Gå tillbaka till **Settings** → **Developer options**
+4. Aktivera **"USB debugging"**
 
-### Gradle Commands
+**Anslut enhet:**
+1. Anslut via USB
+2. Acceptera **"Allow USB debugging"** prompt
+3. Kontrollera i Android Studio att enheten visas
+
+## 🔨 Build Commands
+
+### Via Android Studio GUI
+
+**Debug Build:**
+1. Välj `app` i build configuration
+2. Tryck **"Run"** (▶️) eller Shift+F10
+
+**Release Build:**
+1. Build → Generate Signed Bundle/APK
+2. Välj APK → Next
+3. Skapa eller välj keystore
+4. Build release variant
+
+### Via Command Line
 
 ```bash
-# Bygg debug APK
+# Navigera till Android-projektet
+cd TimeReportCalculator
+
+# Debug build
 ./gradlew assembleDebug
 
-# Bygg release APK  
+# Release build (utan signering)
 ./gradlew assembleRelease
 
-# Rensa byggfiler
+# Installera på ansluten enhet
+./gradlew installDebug
+
+# Rensa build cache
 ./gradlew clean
 
-# Kör enhetstester
+# Kör alla tester
 ./gradlew test
 
-# Kör UI-tester (kräver emulator/enhet)
-./gradlew connectedAndroidTest
-
-# Installera debug på ansluten enhet
-./gradlew installDebug
+# Kontrollera kod-kvalitet
+./gradlew lint
 ```
 
-**Obs**: Gradle wrapper saknas - använd systemets Gradle-installation.
+### APK Output Locations
+- **Debug**: `app/build/outputs/apk/debug/`
+- **Release**: `app/build/outputs/apk/release/`
 
-### Build-varianter
+## 🧪 Testing
 
-- **Debug**: Utvecklingsversion med debugging aktiverat
-- **Release**: Produktionsversion, optimerad och signerad
+### Unit Tests
 
-## 🏛️ Arkitektur
-
-### MVVM + Jetpack Compose
-
-```kotlin
-// Huvudkomponenter
-📁 ui/
-├── 📄 TimeReportApp.kt          # Rot-komponent
-├── 📁 screens/
-│   ├── 📄 SettingsScreen.kt     # Inställningsskärm
-│   └── 📄 StatisticsScreen.kt   # Statistikskärm
-└── 📁 components/
-    ├── 📄 AddDayDialog.kt       # Dialog för att lägga till dag
-    ├── 📄 TimeEntry.kt          # Tidsregistrering
-    └── 📄 PayCalculation.kt     # Löneberäkning
-```
-
-### Datamodeller
-
-```kotlin
-// data/TimeEntry.kt
-data class TimeEntry(
-    val id: String,
-    val date: LocalDate,
-    val startTime: LocalTime,
-    val endTime: LocalTime,
-    val breakMinutes: Int,
-    val description: String? = null
-)
-
-// data/TimeReportData.kt
-data class TimeReportData(
-    val entries: List<TimeEntry>,
-    val settings: Settings
-)
-```
-
-### Affärslogik
-
-```kotlin
-// calculator/PayCalculator.kt
-class PayCalculator {
-    fun calculateOvertimeBonus(entry: TimeEntry, workplaceType: WorkplaceType): Double
-    fun calculateTotalPay(entries: List<TimeEntry>): PaySummary
-    fun calculateTax(grossPay: Double, taxRate: Double): Double
-}
-```
-
-## 🧪 Testning
-
-### Enhetstest
-
+**Kör alla tester:**
 ```bash
-# Kör alla enhetstester
 ./gradlew test
-
-# Specifik testklass
-./gradlew test --tests PayCalculatorTest
 ```
 
-**Testfiler**: `app/src/test/java/`
+**Test-struktur:**
+```
+app/src/test/java/com/example/timereportcalculator/
+├── calculator/
+│   └── PayCalculatorSimpleTest.kt    # Löneberäkning tester
+├── data/
+│   ├── TimeEntryTest.kt              # Datamodell tester
+│   └── HolidayManagerTest.kt         # Helgdag tester
+└── export/
+    └── FileManagerSimpleTest.kt      # Export/import tester
+```
 
-### UI-tester
+### Integration Tests
 
+**Kör instrumentation tester:**
 ```bash
-# Kör alla instrumenterade tester
 ./gradlew connectedAndroidTest
-
-# Specifik testklass
-./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.example.AddDayDialogTest
 ```
 
-**Testfiler**: `app/src/androidTest/java/`
-
-### Exempel testfall
-
-```kotlin
-@Test
-fun `calculate overtime bonus for evening work`() {
-    val entry = TimeEntry(
-        date = LocalDate.of(2024, 1, 15), // Måndag
-        startTime = LocalTime.of(18, 0),   // 18:00
-        endTime = LocalTime.of(21, 0),     // 21:00
-        breakMinutes = 0
-    )
-    
-    val bonus = payCalculator.calculateOvertimeBonus(entry, WorkplaceType.STORE)
-    
-    // Förväntat: 1 timme 50%, 2 timmar 70%
-    assertEquals(expectedBonus, bonus, 0.01)
-}
+**Test-struktur:**
+```
+app/src/androidTest/java/com/example/timereportcalculator/
+├── integration/                      # Integration tester
+└── ui/                              # UI tester
 ```
 
-## 📱 Debugging
+### Test Coverage
 
-### Debug SHA1 Fingerprint
-
-För Google Play Console integration:
-
-```kotlin
-// debug/DebugUtils.kt
-fun logSHA1Fingerprint(context: Context) {
-    // Loggar SHA1 fingerprint för debug builds
-    // Används för Google Drive API setup
-}
+**Generera test coverage:**
+```bash
+./gradlew createDebugCoverageReport
 ```
 
-### Loggning
+**Rapport location:**
+`app/build/reports/coverage/debug/index.html`
 
+## 🎯 Development Workflow
+
+### Git Workflow
+
+**Feature Development:**
+```bash
+# Skapa feature branch
+git checkout -b feature/new-calculation-method
+
+# Gör ändringar...
+git add .
+git commit -m "✨ Add new calculation method for overtime"
+
+# Push till remote
+git push origin feature/new-calculation-method
+
+# Skapa Pull Request på GitHub
+```
+
+**Commit Message Format:**
+```
+<typ>: <beskrivning>
+
+✨ feat: Ny funktionalitet
+🐛 fix: Bugfix
+📚 docs: Dokumentationsändringar
+🎨 style: Formatering (ingen kodändring)
+♻️ refactor: Code refactoring
+⚡ perf: Prestandaförbättringar
+✅ test: Lägga till eller ändra tester
+🔧 chore: Build process eller auxiliary tools
+```
+
+### Code Style
+
+**Kotlin Conventions:**
+- Följ [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html)
+- Använd `ktlint` för automatisk formatering
+- Max 120 tecken per rad
+
+**Compose Conventions:**
+- Använd `@Preview` för komponenter
+- Hoist state uppåt i hierarkin
+- Separera stateful och stateless komponenter
+
+### Code Review Checklist
+
+**Innan Pull Request:**
+- [ ] Alla tester passerar
+- [ ] Ny kod har tester
+- [ ] Dokumentation uppdaterad
+- [ ] APK bygger utan varningar
+- [ ] UI testat på olika skärmstorlekar
+
+## 🐛 Debugging
+
+### Android Studio Debugger
+
+**Sätt breakpoints:**
+1. Klicka i marginalerna bredvid radnummer
+2. Kör i debug mode (🐛 ikon)
+3. App pausar vid breakpoint
+
+**Debugging Windows:**
+- **Variables**: Inspektera variabelvärden
+- **Call Stack**: Se anropskedja
+- **Console**: Loggar och felmeddelanden
+
+### Logcat
+
+**Visa loggar:**
 ```kotlin
 import android.util.Log
 
-// Använd strukturerad loggning
-Log.d("PayCalculator", "Calculating OB for date: $date")
-Log.e("FileManager", "Failed to export data", exception)
-```
-
-### Debugging i Android Studio
-
-1. **Sätt breakpoints** genom att klicka bredvid radnummer
-2. **Kör i debug-läge** (🐛-ikonen)
-3. **Använd Logcat** för att se loggar
-4. **Inspektera variabler** i debugger
-
-## 🔄 Git Workflow
-
-### Branching-strategi
-
-```bash
-# Huvudbranch
-main
-
-# Feature-branches
-feature/add-new-calculation
-feature/improve-ui
-bugfix/fix-timezone-issue
-```
-
-### Commit-meddelanden
-
-Följ formatet:
-```
-📚 Typ: Kort beskrivning
-
-Längre beskrivning om nödvändigt.
-
-🤖 Generated with Claude Code
-Co-Authored-By: Claude <noreply@anthropic.com>
-```
-
-**Typer**:
-- 📚 Dokumentation
-- ✨ Ny funktion  
-- 🐛 Buggfix
-- 🔧 Refaktorering
-- 🧪 Tester
-
-### Pull Request-process
-
-1. **Skapa feature branch**:
-   ```bash
-   git checkout -b feature/my-new-feature
-   ```
-
-2. **Utveckla och testa**:
-   ```bash
-   ./gradlew test
-   ./gradlew assembleDebug
-   ```
-
-3. **Commit ändringar**:
-   ```bash
-   git add .
-   git commit -m "✨ Add new calculation feature"
-   ```
-
-4. **Pusha och skapa PR**:
-   ```bash
-   git push origin feature/my-new-feature
-   # Skapa PR via GitHub interface
-   ```
-
-## 📦 Dependencies
-
-### Compose BOM
-
-```kotlin
-// build.gradle.kts (app)
-implementation(platform("androidx.compose:compose-bom:2024.02.00"))
-implementation("androidx.compose.ui:ui")
-implementation("androidx.compose.ui:ui-tooling-preview")
-implementation("androidx.compose.material3:material3")
-```
-
-### Navigering
-
-```kotlin
-implementation("androidx.navigation:navigation-compose:2.7.6")
-```
-
-### JSON-hantering
-
-```kotlin
-implementation("com.google.code.gson:gson:2.10.1")
-```
-
-### Tester
-
-```kotlin
-testImplementation("junit:junit:4.13.2")
-androidTestImplementation("androidx.test.ext:junit:1.1.5")
-androidTestImplementation("androidx.compose.ui:ui-test-junit4")
-```
-
-## 🚀 Release-process
-
-### 1. Förbered release
-
-```bash
-# Uppdatera versionsnummer i build.gradle.kts
-versionCode = 62
-versionName = "1.1.62-beta"
-
-# Kör alla tester
-./gradlew test connectedAndroidTest
-
-# Bygg release APK
-./gradlew assembleRelease
-```
-
-### 2. Skapa GitHub Release
-
-```bash
-# Tagga versionen
-git tag v1.1.62-beta
-git push origin v1.1.62-beta
-
-# Skapa release via GitHub interface
-# Ladda upp APK från app/build/outputs/apk/release/
-```
-
-### 3. Uppdatera dokumentation
-
-- Uppdatera README.md med nya funktioner
-- Uppdatera [Changelog](Changelog) 
-- Uppdatera wiki om nödvändigt
-
-## 🔧 Felsökning
-
-### Vanliga byggproblem
-
-**"SDK not found"**:
-```bash
-# Kontrollera ANDROID_HOME
-export ANDROID_HOME=/path/to/android-sdk
-```
-
-**"Gradle sync failed"**:
-1. **File** > **Invalidate Caches and Restart**
-2. Kontrollera internetanslutning
-3. Försök med annan Gradle-version
-
-**"Build tools not found"**:
-```bash
-# Installera build tools
-./android-sdk/tools/bin/sdkmanager "build-tools;34.0.0"
-```
-
-### Performance-optimering
-
-**Slow builds**:
-```kotlin
-// gradle.properties
-org.gradle.jvmargs=-Xmx4g -XX:+UseParallelGC
-org.gradle.parallel=true
-org.gradle.daemon=true
-```
-
-**APK-storlek**:
-```kotlin
-// build.gradle.kts
-android {
-    buildTypes {
-        release {
-            isMinifyEnabled = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
-        }
+class PayCalculator {
+    companion object {
+        private const val TAG = "PayCalculator"
+    }
+    
+    fun calculate() {
+        Log.d(TAG, "Starting wage calculation")
+        Log.i(TAG, "Calculation completed: $result")
+        Log.e(TAG, "Error in calculation", exception)
     }
 }
 ```
 
-## 🤝 Bidra till projektet
+**Filtrera loggar:**
+- Package: `com.example.timereportcalculator`
+- Tag: `PayCalculator`
+- Level: Debug/Info/Error
 
-### Kodstil
+### Performance Profiling
 
-- **Kotlin**: Följ [Kotlin style guide](https://kotlinlang.org/docs/coding-conventions.html)
-- **Compose**: Använd [Compose guidelines](https://developer.android.com/jetpack/compose/styleguide)
-- **Kommentarer**: På svenska, kort och tydligt
+**CPU Profiler:**
+1. Välj running app i profiler
+2. Starta CPU recording
+3. Utför actions i app
+4. Stoppa recording och analysera
 
-### Code Review
+**Memory Profiler:**
+- Övervaka heap usage
+- Identifiera memory leaks
+- Optimera object allocation
 
-Innan PR godkänns:
-1. ✅ Alla tester passerar
-2. ✅ Kod följer stilguide
-3. ✅ Dokumentation uppdaterad
-4. ✅ Ingen känslig information
-5. ✅ APK bygger utan varningar
+## 📦 Deployment
 
-### Säkerhet
+### Version Management
 
-- **Aldrig committa**: API-nycklar, lösenord, personuppgifter
-- **Validera**: All användarinput
-- **Testa**: Säkerhetsaspekter
+**Version Code:** Auto-incrementerad via `version.properties`
+```properties
+versionCode=127
+versionName=1.1.127
+```
 
-## 📚 Resurser
+**APK Naming:**
+- Debug: `Tidsregistrerings-Kalkylator-{version}-debug-beta.apk`
+- Release: `Tidsregistrerings-Kalkylator-{version}.apk`
 
-### Android Development
-- [Jetpack Compose Documentation](https://developer.android.com/jetpack/compose)
-- [Android Architecture Guidelines](https://developer.android.com/topic/architecture)
-- [Material Design 3](https://m3.material.io/)
+### Release Process
 
-### Projekt-specifika
-- [Detaljhandelsavtalet](https://www.handels.se/)
-- [GitHub Issues](https://github.com/tjelite1986/Arbetstidskalkylator/issues)
-- [Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)
+1. **Kontrollera** att alla tester passerar
+2. **Uppdatera** version i `version.properties`
+3. **Bygg** release APK
+4. **Testa** APK på fysisk enhet
+5. **Skapa** GitHub release
+6. **Uppdatera** dokumentation
+
+Se **[Release Notes](Release-Notes)** för versionshistorik.
+
+## 🔗 Användbara Resurser
+
+### Dokumentation
+- **[Android Developer Guide](https://developer.android.com/guide)**
+- **[Jetpack Compose Docs](https://developer.android.com/jetpack/compose)**
+- **[Kotlin Language Reference](https://kotlinlang.org/docs/reference/)**
+- **[Material Design 3](https://m3.material.io/)**
+
+### Tools
+- **[ADB Commands](https://developer.android.com/studio/command-line/adb)**
+- **[Gradle Build Tool](https://gradle.org/)**
+- **[ktlint](https://ktlint.github.io/)** - Kotlin linter
+
+### Community
+- **[Android Developers Blog](https://android-developers.googleblog.com/)**
+- **[Kotlin Blog](https://blog.jetbrains.com/kotlin/)**
+- **[Stack Overflow](https://stackoverflow.com/questions/tagged/android)**
+
+## 📞 Support
+
+**Problem med utvecklingsmiljö?**
+
+- **🐛 [Rapportera Issue](https://github.com/tjelite1986/Arbetstidskalkylator/issues)**
+- **💬 [Developer Discussions](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)**
+- **📖 [API Documentation](API-Documentation)**
 
 ---
 
-## 🎯 Nästa steg
+**🚀 Du är nu redo att börja utveckla!**
 
-1. 📚 **[Läs API-dokumentationen →](API-Dokumentation)** för djupare teknisk förståelse
-2. 🐛 **[Rapportera buggar →](https://github.com/tjelite1986/Arbetstidskalkylator/issues)** du hittar under utveckling
-3. 💬 **[Diskutera idéer →](https://github.com/tjelite1986/Arbetstidskalkylator/discussions)** med andra utvecklare
-
----
-
-<div align="center">
-
-**🇸🇪 Utveckla för svenska detaljhandelsanställda**
-
-*Hjälp till att förbättra appen som hjälper arbetare få rätt betalt*
-
-[![Contribute](https://img.shields.io/badge/🤝%20Bidra-GitHub-blue?style=for-the-badge)](https://github.com/tjelite1986/Arbetstidskalkylator)
-
-</div>
+*Nästa steg: Läs [API Documentation](API-Documentation) för teknisk implementation*
